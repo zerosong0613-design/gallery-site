@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 20 * * *' # 매일 05:17 (한국 시간)
   workflow_dispatch:
+  push: # 이 파일을 고치면 바로 한 번 돌려 확인한다
+    branches: [main]
+    paths: [.github/workflows/collect.yml]
 
 permissions:
   contents: write
