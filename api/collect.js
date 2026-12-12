@@ -26,7 +26,9 @@ export async function GET(request) {
     // 읽기에 실패하면 readBlob 이 던지고, 아래 catch 로 가서 아무것도 덮어쓰지 않는다.
     // (실패를 '아카이브 없음'으로 치고 쓰면 그동안 쌓은 지난 전시가 통째로 지워진다.)
     const [previous, archive] = await Promise.all([readBlob(CACHE_PATH), readBlob(ARCHIVE_PATH)]);
-    const nextArchive = mergeArchive(archive, previous, data);
+    // Blob 이 정지됐던 동안의 기록은 저장소 사본(public/data/archive.json)에만 있다. 못 읽으면 다음 날 합친다.
+    const bundled = await fetch(new URL('/data/archive.json', request.url)).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const nextArchive = mergeArchive(archive, previous, bundled, data);
 
     // 아카이브를 먼저 쓴다. 수집본 쓰기가 실패해도 기록은 남게.
     await putJson(ARCHIVE_PATH, nextArchive);

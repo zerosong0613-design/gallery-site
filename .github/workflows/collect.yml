@@ -1,0 +1,34 @@
+# 매일 새벽 서울 전시를 수집해 public/data 에 커밋한다. main 에 커밋되면 Vercel 이 자동으로 배포한다.
+name: 전시 수집
+on:
+  schedule:
+    - cron: '17 20 * * *' # 매일 05:17 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run collect
+        env:
+          CULTUREINFO_SERVICE_KEY: ${{ secrets.CULTUREINFO_SERVICE_KEY }}
+      - name: 커밋
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add public/data
+          git commit -m "전시 목록 갱신 ($(TZ=Asia/Seoul date +%F))"
+          git pull --rebase origin main
+          git push
