@@ -397,7 +397,8 @@ select {
 /* ── 꼬리말 ─────────────────────────────────────────────── */
 footer {
   border-top: var(--rule);
-  padding: var(--sp-5) 0 var(--sp-6);
+  /* 맨 아래에서 '맨 위로' 버튼이 글을 가리지 않게 자리를 비운다. */
+  padding: var(--sp-5) 0 calc(44px + var(--sp-4) * 2);
   font-size: var(--fs-xs);
   color: var(--ink-3);
 }
@@ -417,6 +418,29 @@ footer p { margin: 0 0 var(--sp-1); }
   .facts dt { font-size: var(--fs-sm); }
   .facts dd { margin: 0; }
 }
+
+/* ── 맨 위로 ────────────────────────────────────────────── */
+body:focus { outline: none; box-shadow: none; }
+.to-top {
+  position: fixed;
+  right: var(--sp-4);
+  bottom: calc(var(--sp-4) + env(safe-area-inset-bottom, 0px));
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: var(--paper);
+  background: var(--ink);
+  border: 1px solid var(--paper);
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  transition: background var(--dur) var(--ease);
+}
+.to-top[hidden] { display: none; }
+.to-top:hover { background: var(--ink-2); }
+.to-top .icon { width: 20px; height: 20px; }
 
 /* ── 머리말 링크 ────────────────────────────────────────── */
 .mast-row { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-3); }
