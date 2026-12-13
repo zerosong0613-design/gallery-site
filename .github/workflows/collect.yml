@@ -2,7 +2,12 @@
 name: 전시 수집
 on:
   schedule:
-    - cron: '17 20 * * *' # 매일 05:17 (한국 시간)
+    # GitHub 예약은 늦어지거나 통째로 건너뛰는 날이 있어(2026-12-13) 여러 번 시도한다.
+    # 그날 이미 수집했으면 아래 '오늘 수집했는지 확인'에서 멈춘다. 시각은 한국 시간.
+    - cron: '17 20 * * *' # 05:17
+    - cron: '47 20 * * *' # 05:47
+    - cron: '23 21 * * *' # 06:23
+    - cron: '41 0 * * *' # 09:41
   workflow_dispatch:
   push: # 이 파일을 고치면 바로 한 번 돌려 확인한다
     branches: [main]
@@ -19,15 +24,28 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # 앞선 실행이 방금 올린 커밋까지 본다
+      - name: 오늘 수집했는지 확인
+        id: check
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(TZ=Asia/Seoul date -d "$(jq -r .updatedAt public/data/exhibitions.json)" +%F)
+          echo "마지막 수집 $last"
+          if [ "$last" = "$(TZ=Asia/Seoul date +%F)" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.done != 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.check.outputs.done != 'true'
       - run: npm run collect
+        if: steps.check.outputs.done != 'true'
         env:
           CULTUREINFO_SERVICE_KEY: ${{ secrets.CULTUREINFO_SERVICE_KEY }}
       - name: 커밋
+        if: steps.check.outputs.done != 'true'
         run: |
           git config user.name "$(git log -1 --format=%an)"
           git config user.email "$(git log -1 --format=%ae)"
