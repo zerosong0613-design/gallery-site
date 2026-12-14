@@ -1,5 +1,7 @@
 # 매일 새벽 서울 전시를 수집해 public/data 에 커밋한다. main 에 커밋되면 Vercel 이 자동으로 배포한다.
 name: 전시 수집
+# 매일 05:00 Vercel Cron(api/collect.js)이 GITHUB_DISPATCH_TOKEN 으로 workflow_dispatch 를 보내 실행한다.
+# 아래 GitHub 예약은 그게 안 됐을 때의 보조다.
 on:
   schedule:
     # GitHub 예약은 늦어지거나 통째로 건너뛰는 날이 있어(2026-12-13) 여러 번 시도한다.

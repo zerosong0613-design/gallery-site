@@ -82,5 +82,6 @@
 - 전시 상세 h1 아래 `answerText()` 한 문장(장소·기간·무료 여부). 소개글이 없으면 JSON-LD `description`에도 이 문장을 쓴다.
 - 목록 카드 앞 4장은 지연 로딩하지 않고 첫 장은 `fetchpriority="high"`. 카드 제목은 h3.
 
+- **매일 수집 실행**: Vercel Cron(05:00 KST, `api/collect.js`)이 GitHub Actions '전시 수집' 워크플로를 `workflow_dispatch`로 실행시킨다. Vercel 환경변수 `GITHUB_DISPATCH_TOKEN`(이 저장소만, Actions 읽기·쓰기 권한의 fine-grained 토큰)이 필요하다. 워크플로 자체 예약(05:17 등)은 보조.
 - **아카이브**: `api/collect.js`가 매일 수집할 때 직전 수집본과 새 수집본을 Blob `archive.json`에 합친다(`lib/archive.mjs`). 끝난 전시 상세는 404 대신 '종료된 전시'로 남는다.
 - **내 전시**: `public/mine.js`(저장), `public/mine-ui.js`(카드 버튼·상세 패널), `public/me.js`(내 전시 페이지). 저장할 때 전시 스냅샷을 같이 남겨, 전시가 끝나도 기록이 보인다. 파일 내보내기·불러오기로 기기 이동.
