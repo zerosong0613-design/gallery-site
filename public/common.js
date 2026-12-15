@@ -128,6 +128,8 @@ export const FILTERS = [
 export function chipsHtml(list, active) {
   return FILTERS.map((f) => {
     const count = list.filter(f.test).length;
+    // 하나도 없는 필터는 숨긴다. 기본 필터와 지금 켜 둔 필터는 남겨서 되돌아갈 수 있게 한다.
+    if (!count && f.id !== 'now' && f.id !== active) return '';
     return `<button class="chip" type="button" data-filter="${f.id}" aria-pressed="${f.id === active}">${f.label}<span class="n"> ${count}</span></button>`;
   }).join('');
 }
@@ -148,6 +150,13 @@ export const byEnd = (a, b) => a.isPermanent - b.isPermanent || a.end.localeComp
 
 // 같은 해에 끝나면 종료일의 연도를 생략한다.
 export const period = (start, end) => `${dotted(start)} – ${dotted(start.slice(0, 4) === end.slice(0, 4) ? end.slice(5) : end)}`;
+
+// 카드에서는 올해 안에 시작하고 끝나는 전시의 연도를 뺀다. 끝난 전시는 언제 것인지 알 수 있게 남긴다.
+function cardPeriod(e) {
+  const year = seoulToday().slice(0, 4);
+  if (!e.ended && e.start.startsWith(year) && e.end.startsWith(year)) return `${dotted(e.start.slice(5))} – ${dotted(e.end.slice(5))}`;
+  return period(e.start, e.end);
+}
 
 export const formatKm = (km) => (km < 1 ? `${Math.round(km * 100) * 10}m` : `${km.toFixed(1)}km`);
 
@@ -172,7 +181,7 @@ export function cardHtml(e, i = EAGER_CARDS) {
     <h3>${escapeHtml(e.title)}</h3>
     <p class="venue">${escapeHtml(e.venue.name)} · ${escapeHtml(e.venue.sigungu)}${distance}</p>
     <dl class="facts">
-      <dt>기간</dt><dd>${period(e.start, e.end)}</dd>
+      <dt>기간</dt><dd>${cardPeriod(e)}</dd>
       <dt>관람료</dt><dd>${cardPriceHtml(e)}</dd>
     </dl></a>
     <button class="save" type="button" data-snap="${snapAttr(e)}" aria-pressed="false" aria-label="가볼래요">${SAVE_ICONS}</button></li>`;
@@ -265,7 +274,7 @@ export function detailHtml(e, exhibitions) {
     <article class="detail">
       <div class="d-poster"><img src="${escapeHtml(e.thumbnail)}" alt="${escapeHtml(e.title)} 포스터" fetchpriority="high"></div>
       <div class="d-body">
-        <span class="status${left.soon ? ' soon' : ''}${e.ended ? ' ended' : ''}">${e.ended ? '종료된 전시' : e.upcoming ? '곧 시작' : e.isPermanent ? '상설 전시' : '진행 중'}</span>
+        <span class="status${left.soon ? ' soon' : ''}${e.ended ? ' ended' : ''}">${e.ended ? '종료된 전시' : e.upcoming ? '곧 시작' : e.isPermanent ? '상설 전시' : left.soon ? left.text : '진행 중'}</span>
         <h1>${escapeHtml(e.title)}</h1>
         <p class="venue"><a href="${venueHref(venue)}">${escapeHtml(venue.name)}</a> · ${escapeHtml(venue.sigungu)}</p>
         <p class="answer">${escapeHtml(answerText(e))}</p>
