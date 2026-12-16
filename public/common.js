@@ -46,6 +46,23 @@ export function leftLabel(e) {
 
 // 가격은 자유 텍스트다. '-', '미정', '홈페이지 참고' 처럼 금액이 없는 값은 정보 없음으로 본다.
 export const hasAmount = (e) => /\d/.test(e.price);
+// 무료 대상이 일부인 유료 전시를 전체 무료로 분류하지 않는다.
+export function isFreeAdmission(price) {
+  const parts = String(price ?? '').normalize('NFKC').split(/[\/\n;]+/).map((part) => part.replace(/^[\s※*•]+/u, '').trim());
+  const hasAdmissionCharge = parts.some((part) => {
+    // 전시는 무료지만 별도인 전시장 입장료나 부대 비용은 전시 관람료가 아니다.
+    if (/별도/.test(part) && /입장료|관람료|주차|도록|체험|오디오/.test(part)) return false;
+    const amounts = part.matchAll(/(\d[\d,]*)\s*원/g);
+    return [...amounts].some(([, amount]) => Number(amount.replaceAll(',', '')) > 0) || /^유료(?:\s|$)/.test(part);
+  });
+  if (hasAdmissionCharge) return false;
+  return parts.some((part) => /^(?:(?:전시\s*)?관람료\s*[:：]?\s*)?(?:무료(?:\s*(?:관람|입장))?|(?:관람|입장)\s*무료|0\s*원)[.!]?$/.test(part));
+}
+
+export function normalizeExhibitionFees(data) {
+  return { ...data, exhibitions: data.exhibitions.map((e) => ({ ...e, isFree: isFreeAdmission(e.price) })) };
+}
+
 export const priceParts = (e) => e.price.split(/\s*\/\s*/).filter(Boolean);
 
 // 상세는 /exhibitions/{seq}. 어느 페이지에서 링크해도 같은 곳으로 가도록 절대 경로를 쓴다.
@@ -93,6 +110,7 @@ export function prepare(data, today = seoulToday(), { includeEnded = false } = {
     .filter((e) => (includeEnded || e.end >= today) && venues.has(e.venueId))
     .map((e) => ({
       ...e,
+      isFree: isFreeAdmission(e.price),
       title: decodeEntities(e.title),
       description: decodeEntities(e.description),
       sourceUrl: safeUrl(e.sourceUrl),
