@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:09:11.575Z",
+  "updatedAt": "2026-12-16T20:09:14.062Z",
   "venues": [
     {
       "id": "984",
@@ -452,13 +452,13 @@
       "url": "https://nowonarts.kr/gyeongchun-line-gallery-rental"
     },
     {
-      "id": "13422",
-      "name": "와이아트갤러리",
-      "lat": 37.5623817630809,
-      "lng": 126.991642957434,
-      "sigungu": "중구",
-      "address": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
-      "url": "https://blog.naver.com/gu5658"
+      "id": "13427",
+      "name": "CN갤러리",
+      "lat": 37.5800389234192,
+      "lng": 126.981945857423,
+      "sigungu": "종로구",
+      "address": "서울특별시 종로구 북촌로5길 56-7 (소격동 117-1, 정독도서관 앞)",
+      "url": "https://cngallery.kr/"
     },
     {
       "id": "10639",
@@ -495,15 +495,6 @@
       "sigungu": "종로구",
       "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
       "url": "http://www.insaartcenter.com/"
-    },
-    {
-      "id": "13427",
-      "name": "CN갤러리",
-      "lat": 37.5800389234192,
-      "lng": 126.981945857423,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 북촌로5길 56-7 (소격동 117-1, 정독도서관 앞)",
-      "url": "https://cngallery.kr/"
     },
     {
       "id": "2566",
@@ -569,6 +560,15 @@
       "url": "http://www.umgallery.co.kr"
     },
     {
+      "id": "6194",
+      "name": "갤러리허브",
+      "lat": 37.5614417528647,
+      "lng": 127.038394194396,
+      "sigungu": "성동구",
+      "address": "서울특별시 성동구 왕십리광장로 17 비트플렉스 4층 갤러리허브",
+      "url": "https://www.sdfac.or.kr"
+    },
+    {
       "id": "6711",
       "name": "갤러리 지하",
       "lat": 37.55347218419314,
@@ -576,6 +576,15 @@
       "sigungu": "마포구",
       "address": "서울특별시 마포구 서강로11길 15 지하 1층",
       "url": "http://galleryjiha.com/"
+    },
+    {
+      "id": "10896",
+      "name": "스페이스 소포라",
+      "lat": 37.567854858877,
+      "lng": 126.974177706329,
+      "sigungu": "중구",
+      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
+      "url": "https://www.spacesophora.com/"
     },
     {
       "id": "2291",
@@ -594,15 +603,6 @@
       "sigungu": "종로구",
       "address": "서울특별시 종로구 계동길 84-3 계동 133-6",
       "url": "http://museumhead.com/"
-    },
-    {
-      "id": "10896",
-      "name": "스페이스 소포라",
-      "lat": 37.567854858877,
-      "lng": 126.974177706329,
-      "sigungu": "중구",
-      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
-      "url": "https://www.spacesophora.com/"
     },
     {
       "id": "5352",
@@ -1423,17 +1423,17 @@
       "description": ""
     },
     {
-      "seq": "412348",
-      "title": "와이아트갤러리 기획전 <Latent> 그룹전",
+      "seq": "412769",
+      "title": "김정도 개인전 《이유와 이유》",
       "start": "2026-12-09",
-      "end": "2026-12-16",
-      "venueId": "13422",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4e8192b7407049e78484f474fcc7908a.jpg",
+      "end": "2026-12-20",
+      "venueId": "13427",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4e39b3b0ec2e45858bf22d92a1a35e6e.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://blog.naver.com/gu5658/224507331632",
-      "phone": "02-579-6881",
+      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1796682617",
+      "phone": "+82 (0)2-739-6406",
       "description": ""
     },
     {
@@ -1490,20 +1490,6 @@
       "isPermanent": false,
       "sourceUrl": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2537021",
       "phone": "043-299-9389",
-      "description": ""
-    },
-    {
-      "seq": "412769",
-      "title": "김정도 개인전 《이유와 이유》",
-      "start": "2026-12-09",
-      "end": "2026-12-20",
-      "venueId": "13427",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4e39b3b0ec2e45858bf22d92a1a35e6e.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1796682617",
-      "phone": "+82 (0)2-739-6406",
       "description": ""
     },
     {
@@ -1605,6 +1591,20 @@
       "description": "세상에는 끊임없이 진동하는 것들이 있다. 우리가 듣는 소리와 음악, 눈에 보이지 않는 미세한 움직임까지. 하나의 떨림은 다른 떨림과 만나 조화를 이루기도 하고, 서로 어긋나기도 한다. 이러한 현상은 우리가 살아가며 맺는 수많은 관계와도 닮아 있다. 《이성수: 진동하다 – LOGS IN OSCILLATION》은 진동이라는 현상을 통해 개별 존재와 그들이 맺는 관계를 살펴보는 전시이다. 이성수는 1999년부터 막대기라는 단순한 형상을 중심으로 회화적 탐구를 이어왔다. 초기 작업에서 막대기가 물감의 물성과 회화적 표현을 탐구하기 위한 형태였다면, 한강의 소설 『작별하지 않는다』를 계기로 다시 등장한 막대기는 개별적인 존재를 상징한다. 소설 속 검은 기둥을 죽은 이를 기리는 비목으로 바라본 작가는 비슷한 형태의 막대기 하나하나에 서로 다른 존재의 의미를 부여한다. 최근의 ‘진동’ 연작에서 작가는 막대기 위에 얹은 유채 물감을 자신의 호흡에 맞춰 나이프로 끌어낸다. 물감의 두께와 화면의 요철, 나이프에 남은 물감의 양에 따라 서로 다른 길이와 간격의 흔적이 만들어진다. 형상의 윤곽을 넘어 뻗어 나가는 색은 고정된 화면에 움직임과 리듬을 부여한다. 화면 속 막대기들은 각자의 형태를 유지하면서도 주변의 색과 움직임에 영향을 주고받는다. 어떤 움직임은 서로 맞물리고, 어떤 움직임은 어긋난다. 이러한 관계는 작품에 따라 추락의 감각으로, 혹은 여러 존재가 함께 추는 춤과 같은 장면으로 나타난다. 이성수에게 진동은 회화 속 움직임을 표현하는 방식인 동시에 존재와 관계를 바라보는 하나의 시선이다. 각각의 막대기가 지닌 고유한 리듬과 그 사이에서 발생하는 공진은 서로 다른 존재들이 함께 살아가는 모습을 떠올리게 한다. 이번 전시는 화면 속 개별적인 존재와 그 사이에 펼쳐지는 움직임을 따라가며, 우리가 타인과 관계를 맺고 공존하는 방식에 대해 생각해 보도록 제안한다. Soungsoo Lee The world is filled with things in constant vibration, from the sounds and music we hear to subtle movements invisible to the eye. One vibration encounters another, sometimes forming harmony and sometimes falling out of sync. These phenomena resemble the countless relationships we form throughout our lives. LOGS IN OSCILLATION explores individual existence and the relationships between beings through the phenomenon of vibration. Since 1999, Soungsoo Lee has explored the simple form of the bar as a means of painterly expression. While the bars in his early works served as a vehicle for investigating the material properties of paint, their reappearance following his encounter with Han Kang’s novel We Do Not Part marks a shift toward the representation of individual existence. Interpreting the black pillars in the novel as memorial markers for the deceased, Lee began to associate each seemingly similar form with a distinct individual. In his recent oscillation series, Lee uses a painting knife to draw oil paint outward from the bars, following the rhythm of his own breathing. Variations in paint thickness, surface texture, and the amount of paint remaining on the knife produce traces of different lengths and intervals. Extending beyond the contours of the forms, these colors bring movement and rhythm to the still surface of the canvas. The bars retain their individual forms while influencing and responding to the colors and movements around them. Some movements intersect, while others diverge. Depending on the work, these relationships evoke a sense of falling or unfold like a dance performed by multiple beings. For Lee, vibration is both a means of expressing movement in painting and a way of contemplating existence and relationships. The distinct rhythms of individual bars and the resonance that emerges between them evoke the ways in which different beings coexist. By inviting viewers to follow the individual forms and the movements that unfold between them, this exhibition offers an opportunity to reflect on how we relate to others and exist together."
     },
     {
+      "seq": "413720",
+      "title": "전시 사이 : ( )에 관하여",
+      "start": "2026-12-15",
+      "end": "2026-12-19",
+      "venueId": "6194",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121521182372727.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1721&page=1&p_kind=exhibit&s_idx=&pfmIng=1&s_keyword=&_csrf=31701f00-b3f9-4786-b314-308bd97fd23f",
+      "phone": "02-2204-7579",
+      "description": ""
+    },
+    {
       "seq": "412605",
       "title": "《풍경을 사유하는 감각》",
       "start": "2026-12-16",
@@ -1616,6 +1616,20 @@
       "isPermanent": false,
       "sourceUrl": "https://galleryjiha.com/exhibitions/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176886511&t=board",
       "phone": "갤러리 지하",
+      "description": ""
+    },
+    {
+      "seq": "412977",
+      "title": "독한 독백 The Obsessive Murmur",
+      "start": "2026-12-17",
+      "end": "2027-01-22",
+      "venueId": "10896",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.spacesophora.com/",
+      "phone": "널위한문화예술(program@artculture4u.kr)",
       "description": ""
     },
     {
@@ -1644,20 +1658,6 @@
       "isPermanent": false,
       "sourceUrl": "https://archivist.kr/exi?m=gov&i=1797247510",
       "phone": "+82 (0)-742-9146",
-      "description": ""
-    },
-    {
-      "seq": "412977",
-      "title": "독한 독백 The Obsessive Murmur",
-      "start": "2026-12-17",
-      "end": "2027-01-22",
-      "venueId": "10896",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.spacesophora.com/",
-      "phone": "널위한문화예술(program@artculture4u.kr)",
       "description": ""
     },
     {
