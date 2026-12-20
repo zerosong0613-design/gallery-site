@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:09:18.093Z",
+  "updatedAt": "2026-12-20T20:09:16.660Z",
   "venues": [
     {
       "id": "984",
@@ -47,15 +47,6 @@
       "url": "https://soma.kspo.or.kr/main"
     },
     {
-      "id": "2598",
-      "name": "국립현대미술관 서울관",
-      "lat": 37.5786274905286,
-      "lng": 126.98010361777375,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 삼청로 30 국립현대미술관 서울관",
-      "url": "http://www.mmca.go.kr/"
-    },
-    {
       "id": "11777",
       "name": "숙명여자대학교 정영양자수박물관",
       "lat": 37.5438324857962,
@@ -63,15 +54,6 @@
       "sigungu": "용산구",
       "address": "서울특별시 용산구 청파로47길 99 르네상스플라자 1층",
       "url": "https://home.sookmyung.ac.kr/sites/chungyoungyang/index.do"
-    },
-    {
-      "id": "7964",
-      "name": "종로문화재단",
-      "lat": 37.57074224115166,
-      "lng": 126.97241627761792,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 새문안로3길 3 종로문화재단",
-      "url": "http://jfac.or.kr/"
     },
     {
       "id": "898",
@@ -119,6 +101,15 @@
       "url": "https://sema.seoul.go.kr/kr/visit/art_archive"
     },
     {
+      "id": "2598",
+      "name": "국립현대미술관 서울관",
+      "lat": 37.5786274905286,
+      "lng": 126.98010361777375,
+      "sigungu": "종로구",
+      "address": "서울특별시 종로구 삼청로 30 국립현대미술관 서울관",
+      "url": "http://www.mmca.go.kr/"
+    },
+    {
       "id": "4204",
       "name": "코리아나화장박물관",
       "lat": 37.52406916555441,
@@ -146,15 +137,6 @@
       "url": "https://soma.kspo.or.kr"
     },
     {
-      "id": "2623",
-      "name": "성북구립미술관",
-      "lat": 37.59482890788785,
-      "lng": 126.99488186959195,
-      "sigungu": "성북구",
-      "address": "서울특별시 성북구 성북로 134 성북구립미술관",
-      "url": "http://sma.sbculture.or.kr/"
-    },
-    {
       "id": "186",
       "name": "국립고궁박물관",
       "lat": 37.57662627764461,
@@ -162,15 +144,6 @@
       "sigungu": "종로구",
       "address": "서울특별시 종로구 효자로 12 국립고궁박물관",
       "url": "http://www.gogung.go.kr/"
-    },
-    {
-      "id": "11127",
-      "name": "서울시립 사진미술관",
-      "lat": 37.65550934985558,
-      "lng": 127.04893942490888,
-      "sigungu": "도봉구",
-      "address": "서울특별시 도봉구 마들로13길 68 서울시립 사진미술관",
-      "url": "https://sema.seoul.go.kr/kr/visit/photosema"
     },
     {
       "id": "6717",
@@ -182,15 +155,6 @@
       "url": "https://gfac.or.kr/site/main/home"
     },
     {
-      "id": "1269",
-      "name": "아르코미술관",
-      "lat": 37.58046940261688,
-      "lng": 127.00325199238465,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 동숭길 3 아르코미술관",
-      "url": "https://www.arko.or.kr/artcenter/"
-    },
-    {
       "id": "13130",
       "name": "서울시립 서서울미술관",
       "lat": 37.45774042867782,
@@ -198,6 +162,15 @@
       "sigungu": "금천구",
       "address": "서울특별시 금천구 시흥대로79길 65 서울시립 서서울미술관",
       "url": "https://sema.seoul.go.kr/kr/visit/seoseoul"
+    },
+    {
+      "id": "1269",
+      "name": "아르코미술관",
+      "lat": 37.58046940261688,
+      "lng": 127.00325199238465,
+      "sigungu": "종로구",
+      "address": "서울특별시 종로구 동숭길 3 아르코미술관",
+      "url": "https://www.arko.or.kr/artcenter/"
     },
     {
       "id": "2049",
@@ -272,6 +245,15 @@
       "url": "https://www.instagram.com/thegalleryhosu/"
     },
     {
+      "id": "11127",
+      "name": "서울시립 사진미술관",
+      "lat": 37.65550934985558,
+      "lng": 127.04893942490888,
+      "sigungu": "도봉구",
+      "address": "서울특별시 도봉구 마들로13길 68 서울시립 사진미술관",
+      "url": "https://sema.seoul.go.kr/kr/visit/photosema"
+    },
+    {
       "id": "1272",
       "name": "양천문화회관",
       "lat": 37.51656127129805,
@@ -279,15 +261,6 @@
       "sigungu": "양천구",
       "address": "서울특별시 양천구 목동서로 367 양천문화회관",
       "url": "http://www.yangcheon.go.kr/art/art/main.do"
-    },
-    {
-      "id": "6745",
-      "name": "김근태기념도서관",
-      "lat": 37.68766726029315,
-      "lng": 127.04401177464752,
-      "sigungu": "도봉구",
-      "address": "서울특별시 도봉구 도봉산길 14 김근태기념도서관",
-      "url": "https://www.geuntae.co.kr/"
     },
     {
       "id": "10996",
@@ -299,13 +272,13 @@
       "url": ""
     },
     {
-      "id": "13225",
-      "name": "갤러리나우",
-      "lat": 37.5227599286117,
-      "lng": 127.034970463533,
-      "sigungu": "강남구",
-      "address": "서울특별시 강남구 언주로152길 16 갤러리나우",
-      "url": "https://gallery-now.com/"
+      "id": "6745",
+      "name": "김근태기념도서관",
+      "lat": 37.68766726029315,
+      "lng": 127.04401177464752,
+      "sigungu": "도봉구",
+      "address": "서울특별시 도봉구 도봉산길 14 김근태기념도서관",
+      "url": "https://www.geuntae.co.kr/"
     },
     {
       "id": "13458",
@@ -315,6 +288,15 @@
       "sigungu": "종로구",
       "address": "서울특별시 종로구 우정국로 51 선일빌딩",
       "url": "http://www.allmeartspace.com"
+    },
+    {
+      "id": "13225",
+      "name": "갤러리나우",
+      "lat": 37.5227599286117,
+      "lng": 127.034970463533,
+      "sigungu": "강남구",
+      "address": "서울특별시 강남구 언주로152길 16 갤러리나우",
+      "url": "https://gallery-now.com/"
     },
     {
       "id": "10476",
@@ -344,15 +326,6 @@
       "url": "http://www.galleryilho.com"
     },
     {
-      "id": "12999",
-      "name": "예술공간 의식주",
-      "lat": 37.5764562255178,
-      "lng": 126.930947128691,
-      "sigungu": "서대문구",
-      "address": "서울특별시 서대문구 홍연길 80 201호",
-      "url": "https://www.instagram.com/the_necessaries/"
-    },
-    {
       "id": "10423",
       "name": "아케이드서울 [문래]",
       "lat": 37.5155168,
@@ -380,33 +353,6 @@
       "url": "https://www.instagram.com/superior_gallery/"
     },
     {
-      "id": "1553",
-      "name": "인사아트센터 충북갤러리",
-      "lat": 37.57384613490149,
-      "lng": 126.98460180735796,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
-      "url": "http://www.insaartcenter.com/"
-    },
-    {
-      "id": "13090",
-      "name": "16아카이브",
-      "lat": 37.5633707166453,
-      "lng": 126.998842453489,
-      "sigungu": "중구",
-      "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
-      "url": "https://www.instagram.com/16akaiv/"
-    },
-    {
-      "id": "13427",
-      "name": "CN갤러리",
-      "lat": 37.5800389234192,
-      "lng": 126.981945857423,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 북촌로5길 56-7 (소격동 117-1, 정독도서관 앞)",
-      "url": "https://cngallery.kr/"
-    },
-    {
       "id": "10639",
       "name": "갤러리 플래닛",
       "lat": 37.5275164514377,
@@ -425,6 +371,33 @@
       "url": "http://grimson.co.kr/"
     },
     {
+      "id": "13090",
+      "name": "16아카이브",
+      "lat": 37.5633707166453,
+      "lng": 126.998842453489,
+      "sigungu": "중구",
+      "address": "서울특별시 중구 퇴계로45길 31-15 2층 16아카이브",
+      "url": "https://www.instagram.com/16akaiv/"
+    },
+    {
+      "id": "1553",
+      "name": "인사아트센터 충북갤러리",
+      "lat": 37.57384613490149,
+      "lng": 126.98460180735796,
+      "sigungu": "종로구",
+      "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
+      "url": "http://www.insaartcenter.com/"
+    },
+    {
+      "id": "2554",
+      "name": "서울시립 북서울미술관",
+      "lat": 37.64089114205458,
+      "lng": 127.06680335608173,
+      "sigungu": "노원구",
+      "address": "서울특별시 노원구 동일로 1238 서울시립미술관 북서울미술관",
+      "url": "https://sema.seoul.go.kr/kr/visit/bukseoul"
+    },
+    {
       "id": "5021",
       "name": "김희수아트센터",
       "lat": 37.5905126252,
@@ -432,15 +405,6 @@
       "sigungu": "동대문구",
       "address": "서울특별시 동대문구 홍릉로 118 김희수아트센터",
       "url": "https://soorimcf.or.kr/"
-    },
-    {
-      "id": "2566",
-      "name": "전북도립미술관 서울분관",
-      "lat": 37.57902433306229,
-      "lng": 126.98267335723898,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 율곡로3길 74-9 전북도립미술관 서울분관",
-      "url": "https://www.jma.go.kr/web/page.php?pcode=EB02"
     },
     {
       "id": "10469",
@@ -486,15 +450,6 @@
       "sigungu": "종로구",
       "address": "",
       "url": "http://www.duruartspace.co.kr"
-    },
-    {
-      "id": "6711",
-      "name": "갤러리 지하",
-      "lat": 37.55347218419314,
-      "lng": 126.93267494968443,
-      "sigungu": "마포구",
-      "address": "서울특별시 마포구 서강로11길 15 지하 1층",
-      "url": "http://galleryjiha.com/"
     },
     {
       "id": "7961",
@@ -632,20 +587,6 @@
       "description": ""
     },
     {
-      "seq": "364987",
-      "title": "MMCA 필름앤비디오 2026",
-      "start": "2026-04-20",
-      "end": "2026-12-20",
-      "venueId": "2598",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/d9e4dd01c2124e5c9981cb96f8979844.jpg",
-      "price": "미정",
-      "isFree": false,
-      "isPermanent": false,
-      "sourceUrl": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601060002025",
-      "phone": "국립현대미술관 02‒3701‒9500",
-      "description": "서울관 영상관에서는 실험영화, 다큐멘터리, 예술영화 등 형식과 장르, 시대를 아우르는 폭넓은 상영 프로그램을 통해 관객에게 다양한 영상 문화를 경험할 수 있는 장을 마련한다. 2026년에는 미술관의 주요 기획전과 긴밀히 연결되는 전시 연계 프로그램, 서울국제실험영화페스티벌과 협력해 프랑스 실험영화 거장의 작품을 조명하는 특별 프로그램, 남미 여성 영화감독들의 작품을 중심으로 구성된 주제 기획 프로그램 등으로 연중 운영된다."
-    },
-    {
       "seq": "383876",
       "title": "2026년 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <이음-확장>",
       "start": "2026-05-04",
@@ -657,20 +598,6 @@
       "isPermanent": false,
       "sourceUrl": "https://home.sookmyung.ac.kr/sites/chungyoungyang/index.do",
       "phone": "정영양자수박물관 02-2077-7210",
-      "description": ""
-    },
-    {
-      "seq": "394839",
-      "title": "김창열 화가의 집 개관전 <김창열, 물방울의 흔적>",
-      "start": "2026-05-29",
-      "end": "2026-12-20",
-      "venueId": "7964",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/f673240ab58f486bb52d470357c90d3b.jpg",
-      "price": "5,000원",
-      "isFree": false,
-      "isPermanent": false,
-      "sourceUrl": "https://www.jfac.or.kr/site/main/program/perf_exhi_list_view?pgIdx=2735",
-      "phone": "02-6951-2106",
       "description": ""
     },
     {
@@ -730,20 +657,6 @@
       "description": ""
     },
     {
-      "seq": "366251",
-      "title": "서도호",
-      "start": "2026-08-27",
-      "end": "2027-02-09",
-      "venueId": "2598",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/4de3578f241748189727d679d8e04ce5.png",
-      "price": "미정",
-      "isFree": false,
-      "isPermanent": false,
-      "sourceUrl": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601200002041",
-      "phone": "국립현대미술관 02‒3701‒9500",
-      "description": "한국을 대표하는 설치미술가 서도호의 대규모 개인전으로, 초기작부터 주요작품, 그리고 현재 진행중인 프로젝트에 이르기까지 그의 예술세계를 총체적으로 아우르며, 작가의 개념적 기반과 실천적 확장을 입체적으로 조명한다 . 작가는 이주와 거주 , 개인과 공동체라는 주제를 중심으로 공간 기억 정체성에 관한 문제를 심화해왔으며 , 다학제적 연구를 토대로 창작의 반경을 더욱 확장하고 있다. 그의 작업 세계를 재정립하는 이번 전시를 통해 한국 현대미술의 위상을 제고하는 동시에 관람자 각자의 서사 속에서 그의 주제가 새롭게 전이되고 확장되는 경험이 되기를 기대한다."
-    },
-    {
       "seq": "395490",
       "title": "《오윤》",
       "start": "2026-08-27",
@@ -756,6 +669,20 @@
       "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1576838",
       "phone": "서울시립 미술아카이브 02-2124-7409",
       "description": ""
+    },
+    {
+      "seq": "366251",
+      "title": "서도호",
+      "start": "2026-08-27",
+      "end": "2027-02-09",
+      "venueId": "2598",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/4de3578f241748189727d679d8e04ce5.png",
+      "price": "미정",
+      "isFree": false,
+      "isPermanent": false,
+      "sourceUrl": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601200002041",
+      "phone": "국립현대미술관 02‒3701‒9500",
+      "description": "한국을 대표하는 설치미술가 서도호의 대규모 개인전으로, 초기작부터 주요작품, 그리고 현재 진행중인 프로젝트에 이르기까지 그의 예술세계를 총체적으로 아우르며, 작가의 개념적 기반과 실천적 확장을 입체적으로 조명한다 . 작가는 이주와 거주 , 개인과 공동체라는 주제를 중심으로 공간 기억 정체성에 관한 문제를 심화해왔으며 , 다학제적 연구를 토대로 창작의 반경을 더욱 확장하고 있다. 그의 작업 세계를 재정립하는 이번 전시를 통해 한국 현대미술의 위상을 제고하는 동시에 관람자 각자의 서사 속에서 그의 주제가 새롭게 전이되고 확장되는 경험이 되기를 기대한다."
     },
     {
       "seq": "400440",
@@ -814,20 +741,6 @@
       "description": ""
     },
     {
-      "seq": "402890",
-      "title": "성북아트위크 특별전시 《서세옥·서도호: 어루만지다(撫)》",
-      "start": "2026-10-20",
-      "end": "2026-12-20",
-      "venueId": "2623",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/371fb678595e40cea2d67e6cf948c4cd.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sma.sbculture.or.kr/sma/exhibition/current.do?mode=view&articleNo=54862",
-      "phone": "성북구립미술관 02-6925-5011",
-      "description": ""
-    },
-    {
       "seq": "402891",
       "title": "《린 허쉬만 리슨: 나의 [나]들》",
       "start": "2026-10-21",
@@ -856,20 +769,6 @@
       "description": ""
     },
     {
-      "seq": "405338",
-      "title": "포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
-      "start": "2026-10-28",
-      "end": "2026-12-20",
-      "venueId": "11127",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/cf5591745b1845d0844277e89fb29bd0.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041",
-      "phone": "서울시립 사진미술관 02-2124-7600",
-      "description": ""
-    },
-    {
       "seq": "406393",
       "title": "2026 관악아트페어 <미술에 진심 3050>",
       "start": "2026-11-04",
@@ -884,20 +783,6 @@
       "description": ""
     },
     {
-      "seq": "414006",
-      "title": "지역예술도약지원 통합전시《2026 ARKO LEAP》",
-      "start": "2026-11-05",
-      "end": "2027-02-14",
-      "venueId": "1269",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/1cf0113d6dc64a6db55a7beea8bf12b8.gif",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.arko.or.kr/artcenter/board/view/506?bid=266&cid=718022",
-      "phone": "061-900-2342",
-      "description": ""
-    },
-    {
       "seq": "405277",
       "title": "2026 서서울미술관 뉴미디어 신진작가전 《탈피하지 못하는 뱀은》",
       "start": "2026-11-05",
@@ -909,6 +794,20 @@
       "isPermanent": false,
       "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1604602",
       "phone": "서울시립 서서울미술관 02-2124-5800",
+      "description": ""
+    },
+    {
+      "seq": "414006",
+      "title": "지역예술도약지원 통합전시《2026 ARKO LEAP》",
+      "start": "2026-11-05",
+      "end": "2027-02-14",
+      "venueId": "1269",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/1cf0113d6dc64a6db55a7beea8bf12b8.gif",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.arko.or.kr/artcenter/board/view/506?bid=266&cid=718022",
+      "phone": "061-900-2342",
       "description": ""
     },
     {
@@ -1038,17 +937,17 @@
       "description": ""
     },
     {
-      "seq": "409449",
-      "title": "《요모조모 이슬기》",
-      "start": "2026-11-26",
-      "end": "2027-02-28",
-      "venueId": "1387",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/94fd0abcdb9140e789156ff612da386e.jpg",
+      "seq": "409453",
+      "title": "《확산의 물결》",
+      "start": "2026-11-25",
+      "end": "2027-03-21",
+      "venueId": "11127",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/fefaf5b885f741d2bfa538a7a4157d85.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
-      "phone": "서울시립미술관 02-2124-8868",
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817",
+      "phone": "서울시립 사진미술관 02-2124-7600",
       "description": ""
     },
     {
@@ -1066,17 +965,17 @@
       "description": ""
     },
     {
-      "seq": "412307",
-      "title": "2026 김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》",
-      "start": "2026-12-01",
-      "end": "2027-01-31",
-      "venueId": "6745",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2c00a68a87b34526b08125afd818f1c3.jpg",
+      "seq": "409449",
+      "title": "《요모조모 이슬기》",
+      "start": "2026-11-26",
+      "end": "2027-02-28",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/94fd0abcdb9140e789156ff612da386e.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
-      "phone": "김근태기념도서관 02-956-3100 / 070-7718-8136",
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
+      "phone": "서울시립미술관 02-2124-8868",
       "description": ""
     },
     {
@@ -1094,18 +993,18 @@
       "description": ""
     },
     {
-      "seq": "410344",
-      "title": "풍경을 사유하다 Meditations on the Mindscape",
-      "start": "2026-12-02",
-      "end": "2026-12-26",
-      "venueId": "13225",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120121184528054.jpg",
+      "seq": "412307",
+      "title": "2026 김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "venueId": "6745",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2c00a68a87b34526b08125afd818f1c3.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "http://www.gallery-now.com",
-      "phone": "02-725-2930",
-      "description": "1990년대 후반 실내풍경에서 시작된 남경민 작가의 작업은 나비풍경과 화가의 작업실, 화가의 서재를 거쳐 최근의 밤 풍경으로 이어져 왔다. 서로 다른 소재와 형식으로 전개되었지만, 그 중심에는 자신을 이해하고 존재의 의미를 찾아가는 과정이 자리한다. 작가는 회화 속 공간을 '나를 담는 그릇'이라고 표현한다. 창과 문을 통해 들어오는 빛과 어둠, 거울에 반영된 풍경, 화면 속에 배치된 사물들은 모두 작가의 감정과 의식을 담아내는 요소들이다. 작가에게 공간은 현실을 재현하는 장소인 동시에 기억과 상상, 사유가 결합하여 형성되는 또 하나의 세계이며, 그림 속에 구축된 풍경은 곧 작가 자신을 드러내는 방식이 되었다. 이러한 공간에 대한 탐구는 남경민 작가의 대표적인 연작인 '화가의 작업실'에서 구체화되었다. 자신의 작업실을 내면과 마주하는 공간으로 인식했던 작가는 고흐, 세잔, 모네, 마그리트 등 미술사 속 거장들의 작업실을 상상으로 재구성하기 시작했다. 이 과정에서 작가는 단순히 그들의 작업 환경을 재현하는 것이 아니라 작품과 생애를 연구하고, 그들이 추구했던 예술적 가치와 삶의 흔적을 자신의 회화 안으로 불러들였다. 실제 공간과 상상 속 공간, 과거와 현재가 중첩된 화면에서 거장들의 작품과 사물은 서로 관계를 맺으며 새로운 풍경을 형성한다. 특히 창과 문, 거울은 서로 다른 공간을 연결하면서 현실과 비현실의 경계를 모호하게 만드는 중요한 장치로 기능했다. 작가는 이처럼 다른 예술가들의 세계를 탐구하고 그들과 상상 속의 대화를 나누는 과정을 통해 자신의 예술관을 되돌아보았다. 결국 화가의 작업실 역시 타인의 삶을 빌려 작가 자신의 내면을 들여다보는 공간이었던 셈이다. 최근 남경민 작가의 시선은 오랫동안 창밖에 자리했던 자연으로 더욱 깊이 향하고 있다. 이러한 변화에는 19년 만에 다시 찾은 영은미술관의 경험이 자리한다. 과거 같은 작업실에서 하루 대부분을 그림에 몰두했던 작가는 당시 창밖의 자연을 충분히 바라볼 여유조차 없었다고 회상한다. 그러나 오랜 시간이 흐른 뒤 다시 마주한 숲은 이전과는 다른 깊이로 다가왔다. 작가는 그 변화를 자연의 성장 뿐 아니라 자신이 지나온 시간과 예술에 대한 인식의 변화에서 발견한다. 어린 시절부터 숲과 나무를 사랑하고 자연에서 위안을 얻어왔던 그녀에게 다시 마주한 풍경은 자신의 내면이 투영된 대상으로 다가온 것이다. 과거 실내풍경에서 창 너머의 자연이 동경과 상상의 대상이었다면, 이제 자연은 화면의 중심에서 작가 자신의 사유를 이끌어가는 공간으로 확장되었다. 이러한 변화는 밤의 숲과 수영장을 그린 최근 작품에서 드러난다. 밤의 풍경은 영은미술관의 고요한 숲과 작가가 오랜 시간 간직해 온 개인적인 경험이 결합하여 형성되었다. 약 15년간 수영을 하며 물속에 잠겼을 때 느꼈던 완전한 고요함은 작가에게 깊은 위안의 기억으로 남아 있었다. 외부의 소음에서 벗어나 오롯이 자신에게 집중할 수 있었던 그 순간의 감각은 밤의 숲과 수영장을 그리는 과정에서 되살아났다. 과거 실내풍경의 거울이 자신과 주변 세계를 비추는 장치였다면, 이제 수영장의 수면은 하늘과 나무를 반영하며 작가의 내면을 성찰하게 하는 또 하나의 거울이 된다. 특히 작가는 이전에는 음악이 없는 침묵을 부담스럽게 느꼈지만, 최근에는 오히려 고요함 속에서 더욱 깊이 몰입한다고 말한다. 낮에는 미처 느끼지 못했던 바람과 풀벌레의 소리, 어둠 속에서 더욱 선명해지는 감각들은 밤의 풍경을 사유와 명상의 공간으로 이끈다. 이번 전시에서 남경민 작가는 밤의 숲과 수영장 풍경을 중심으로 새롭게 제작한 나비풍경을 함께 선보인다. 실내에서 열린 창을 향해 날아가는 나비는 작가의 자의식의 흐름을 나타내며, 그 너머의 자연은 밤의 수영장과 숲으로 이어지는 또 다른 풍경을 상상하게 한다. 이러한 공간의 연결은 오랜 시간 자신의 내면을 탐구해 온 작가의 회화적 여정과도 맞닿아 있다. 남경민 작가는 이번 전시를 통해 관람객이 일상의 소란에서 잠시 벗어나 그림 앞에서 자신만의 고요함과 평온을 발견하기를 바란다. 그러나 작품이 전하는 감정과 의미를 하나로 규정하지는 않는다. 작가의 내면에서 출발한 풍경은 관람자의 경험과 감각에 따라 또 다른 공간으로 확장될 수 있기 때문이다. 이번 전시는 작가 남경민이 오랫동안 구축해 온 회화적 공간이 자연을 통해 새로운 깊이로 이어지는 자리이자, 그 풍경을 마주한 관람객 역시 자신의 내면을 돌아보고 잠시 사유의 시간에 머무를 수 있도록 하는 전시이다."
+      "sourceUrl": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
+      "phone": "김근태기념도서관 02-956-3100 / 070-7718-8136",
+      "description": ""
     },
     {
       "seq": "409897",
@@ -1120,6 +1019,20 @@
       "sourceUrl": "http://www.allmeartspace.com",
       "phone": "02-733-2002",
       "description": "《WINTER SALON : 20세기 유럽 회화 컬렉션》 20th Century European Painting Collection 2026.12.2 – 12.21 유럽 곳곳에서 발견한 20세기 회화들을 한자리에서 만나는 특별한 겨울 살롱. 영국, 프랑스, 덴마크 등 유럽 각지의 작가 작업실과 소규모 갤러리, 지역 경매를 통해 수집한 회화 작품들을 소개합니다. 영국 왕립예술협회 회원 작가의 정물화부터 파리 살롱에 출품된 풍경화, 북유럽 특유의 차분한 색감이 담긴 꽃 정물까지. 국내에는 잘 알려지지 않았지만 자신만의 시선과 조형 언어를 지닌 화가들의 작품을 만날 수 있습니다. 세잔, 모란디, 마티스 이후 이어진 유럽 모더니즘의 감각은 일상의 풍경과 정물, 인물 속에서 다채롭게 펼쳐집니다. 이번 전시는 작가의 명성보다 작품 자체의 아름다움과 완성도에 주목합니다. 잘 알려지지 않았던 그림들 속에서 새로운 취향을 발견하고, 오래 곁에 두고 싶은 작품을 만나보세요. 한 해의 끝, 그림이 주는 작은 기쁨과 예술적 발견을 올미아트스페이스에서 경험해 보세요. A special winter exhibition of 20th-century European paintings collected from across Europe. Featuring works found in artists’ studios, galleries, and local auctions in the UK, France, Denmark, and beyond. Explore still lifes, landscapes, and flower paintings by artists who each have their own style. Inspired by Cézanne, Morandi, and Matisse, these paintings show the beauty of everyday life through color, light, and shape. Discover beautiful art beyond famous names, and find a painting you’ll love. End the year with a little joy and art at ALLME ARTSPACE."
+    },
+    {
+      "seq": "410344",
+      "title": "풍경을 사유하다 Meditations on the Mindscape",
+      "start": "2026-12-02",
+      "end": "2026-12-26",
+      "venueId": "13225",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120121184528054.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "http://www.gallery-now.com",
+      "phone": "02-725-2930",
+      "description": "1990년대 후반 실내풍경에서 시작된 남경민 작가의 작업은 나비풍경과 화가의 작업실, 화가의 서재를 거쳐 최근의 밤 풍경으로 이어져 왔다. 서로 다른 소재와 형식으로 전개되었지만, 그 중심에는 자신을 이해하고 존재의 의미를 찾아가는 과정이 자리한다. 작가는 회화 속 공간을 '나를 담는 그릇'이라고 표현한다. 창과 문을 통해 들어오는 빛과 어둠, 거울에 반영된 풍경, 화면 속에 배치된 사물들은 모두 작가의 감정과 의식을 담아내는 요소들이다. 작가에게 공간은 현실을 재현하는 장소인 동시에 기억과 상상, 사유가 결합하여 형성되는 또 하나의 세계이며, 그림 속에 구축된 풍경은 곧 작가 자신을 드러내는 방식이 되었다. 이러한 공간에 대한 탐구는 남경민 작가의 대표적인 연작인 '화가의 작업실'에서 구체화되었다. 자신의 작업실을 내면과 마주하는 공간으로 인식했던 작가는 고흐, 세잔, 모네, 마그리트 등 미술사 속 거장들의 작업실을 상상으로 재구성하기 시작했다. 이 과정에서 작가는 단순히 그들의 작업 환경을 재현하는 것이 아니라 작품과 생애를 연구하고, 그들이 추구했던 예술적 가치와 삶의 흔적을 자신의 회화 안으로 불러들였다. 실제 공간과 상상 속 공간, 과거와 현재가 중첩된 화면에서 거장들의 작품과 사물은 서로 관계를 맺으며 새로운 풍경을 형성한다. 특히 창과 문, 거울은 서로 다른 공간을 연결하면서 현실과 비현실의 경계를 모호하게 만드는 중요한 장치로 기능했다. 작가는 이처럼 다른 예술가들의 세계를 탐구하고 그들과 상상 속의 대화를 나누는 과정을 통해 자신의 예술관을 되돌아보았다. 결국 화가의 작업실 역시 타인의 삶을 빌려 작가 자신의 내면을 들여다보는 공간이었던 셈이다. 최근 남경민 작가의 시선은 오랫동안 창밖에 자리했던 자연으로 더욱 깊이 향하고 있다. 이러한 변화에는 19년 만에 다시 찾은 영은미술관의 경험이 자리한다. 과거 같은 작업실에서 하루 대부분을 그림에 몰두했던 작가는 당시 창밖의 자연을 충분히 바라볼 여유조차 없었다고 회상한다. 그러나 오랜 시간이 흐른 뒤 다시 마주한 숲은 이전과는 다른 깊이로 다가왔다. 작가는 그 변화를 자연의 성장 뿐 아니라 자신이 지나온 시간과 예술에 대한 인식의 변화에서 발견한다. 어린 시절부터 숲과 나무를 사랑하고 자연에서 위안을 얻어왔던 그녀에게 다시 마주한 풍경은 자신의 내면이 투영된 대상으로 다가온 것이다. 과거 실내풍경에서 창 너머의 자연이 동경과 상상의 대상이었다면, 이제 자연은 화면의 중심에서 작가 자신의 사유를 이끌어가는 공간으로 확장되었다. 이러한 변화는 밤의 숲과 수영장을 그린 최근 작품에서 드러난다. 밤의 풍경은 영은미술관의 고요한 숲과 작가가 오랜 시간 간직해 온 개인적인 경험이 결합하여 형성되었다. 약 15년간 수영을 하며 물속에 잠겼을 때 느꼈던 완전한 고요함은 작가에게 깊은 위안의 기억으로 남아 있었다. 외부의 소음에서 벗어나 오롯이 자신에게 집중할 수 있었던 그 순간의 감각은 밤의 숲과 수영장을 그리는 과정에서 되살아났다. 과거 실내풍경의 거울이 자신과 주변 세계를 비추는 장치였다면, 이제 수영장의 수면은 하늘과 나무를 반영하며 작가의 내면을 성찰하게 하는 또 하나의 거울이 된다. 특히 작가는 이전에는 음악이 없는 침묵을 부담스럽게 느꼈지만, 최근에는 오히려 고요함 속에서 더욱 깊이 몰입한다고 말한다. 낮에는 미처 느끼지 못했던 바람과 풀벌레의 소리, 어둠 속에서 더욱 선명해지는 감각들은 밤의 풍경을 사유와 명상의 공간으로 이끈다. 이번 전시에서 남경민 작가는 밤의 숲과 수영장 풍경을 중심으로 새롭게 제작한 나비풍경을 함께 선보인다. 실내에서 열린 창을 향해 날아가는 나비는 작가의 자의식의 흐름을 나타내며, 그 너머의 자연은 밤의 수영장과 숲으로 이어지는 또 다른 풍경을 상상하게 한다. 이러한 공간의 연결은 오랜 시간 자신의 내면을 탐구해 온 작가의 회화적 여정과도 맞닿아 있다. 남경민 작가는 이번 전시를 통해 관람객이 일상의 소란에서 잠시 벗어나 그림 앞에서 자신만의 고요함과 평온을 발견하기를 바란다. 그러나 작품이 전하는 감정과 의미를 하나로 규정하지는 않는다. 작가의 내면에서 출발한 풍경은 관람자의 경험과 감각에 따라 또 다른 공간으로 확장될 수 있기 때문이다. 이번 전시는 작가 남경민이 오랫동안 구축해 온 회화적 공간이 자연을 통해 새로운 깊이로 이어지는 자리이자, 그 풍경을 마주한 관람객 역시 자신의 내면을 돌아보고 잠시 사유의 시간에 머무를 수 있도록 하는 전시이다."
     },
     {
       "seq": "412547",
@@ -1178,20 +1091,6 @@
       "description": "자연의 숨결, 흔적의 미학展 2026. 12. 05 - 12. 29 전시제목: 자연의 숨결, 흔적의 미학 참여작가: 이우환, 이배, 김재선, 윤병락 전시기간: 2026. 12. 05 (토) - 12. 29 (화) 관람시간: 10:30 - 18:00 (일, 월 휴관) 전시장소: 서울시 종로구 삼청로 127-2, 갤러리일호 작품목록: https://blog.naver.com/galleryilho/224499695531 전시개요 자연의 숨결, 흔적의 미학 자연에서 비롯된 물질과 그 위에 새겨진 시간의 흔적을 마주하는 기획전 “자연의 숨결, 흔적의 미학”은 각기 다른 조형 세계를 구축해 온 네 작가의 작업을 한자리에 모았습니다. 이우환은 절제된 붓질과 여백을 통해 사물과 공간, 인간이 맺는 관계의 울림을 전하고, 이배는 불을 거친 ‘숯’의 물성과 겹겹이 쌓인 궤적으로 원초적 생명력과 역동성을 드러냅니다. 김재선은 닥나무를 두드려 만든 한지 위에 세월과 발자국을 새겨 삶의 여정과 희망을 담아내고 윤병락은 햇빛과 바람을 머금고 익어간 사과를 비정형 화면 위에 생생하게 펼쳐내며 풍요와 행복의 에너지를 건넵니다. 재료의 본성과 작가의 묵묵한 시간이 빚어낸 깊은 흔적 속에서, 자연의 숨결을 느끼고 내면을 돌아보는 고요한 사유의 시간을 만나보시기 바랍니다."
     },
     {
-      "seq": "413515",
-      "title": "김리나 개인전 《그려내기》",
-      "start": "2026-12-05",
-      "end": "2026-12-20",
-      "venueId": "12999",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/5a4a01814f7f479fbdf718552be0c801.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1797247266",
-      "phone": "+82 (0)10-7501-8186",
-      "description": ""
-    },
-    {
       "seq": "413514",
       "title": "성지윤·정주원 《JOY COY BOY TOY》",
       "start": "2026-12-06",
@@ -1234,20 +1133,6 @@
       "description": ""
     },
     {
-      "seq": "413922",
-      "title": "2026 관악 예술창작 지원사업 <젊은 예술가의 창작노트> 성과공유회",
-      "start": "2026-12-08",
-      "end": "2026-12-20",
-      "venueId": "6717",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121621262066798.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/357",
-      "phone": "02-6357-5003",
-      "description": ""
-    },
-    {
       "seq": "413650",
       "title": "《함께해, 양! -멀고도 가까운 양 이야기-》",
       "start": "2026-12-08",
@@ -1259,48 +1144,6 @@
       "isPermanent": false,
       "sourceUrl": "https://www.nfm.go.kr/user/planexhibition/home/20/selectPlanExhibitionNView.do?planExhibitionIdx=1643&page=1",
       "phone": "국립민속박물관 본관 02-3704-3114",
-      "description": ""
-    },
-    {
-      "seq": "413106",
-      "title": "[충북갤러리 서울] 최규락 개인전 <합리적 급진주의자>",
-      "start": "2026-12-09",
-      "end": "2026-12-21",
-      "venueId": "1553",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/7b95f689b824447691fc0b7f2e043873.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2537021",
-      "phone": "043-299-9389",
-      "description": ""
-    },
-    {
-      "seq": "412770",
-      "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
-      "start": "2026-12-09",
-      "end": "2026-12-27",
-      "venueId": "13090",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://16akaiv.com/exhibitions/according-to",
-      "phone": "16아카이브 공식 이메일(16akaiv@gmail.com)",
-      "description": ""
-    },
-    {
-      "seq": "412769",
-      "title": "김정도 개인전 《이유와 이유》",
-      "start": "2026-12-09",
-      "end": "2026-12-20",
-      "venueId": "13427",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4e39b3b0ec2e45858bf22d92a1a35e6e.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1796682617",
-      "phone": "+82 (0)2-739-6406",
       "description": ""
     },
     {
@@ -1332,6 +1175,48 @@
       "description": "우리는 저마다의 방식으로 잠시 머물 수 있는 장소를 꿈꾼다. 도시의 질서와 사회적 관계, 일상에 부여된 수많은 역할로부터 한 걸음 물러나 온전히 자신을 마주할 수 있는 곳. 작가에게 ‘휴양지’는 이러한 내면의 필요에서 출발한다. 그것은 특정한 지리적 장소나 현실의 풍경을 의미하기보다, 외부 세계의 규범과 요구로부터 벗어나 자신의 감각과 감정을 되돌아볼 수 있는 심리적 공간에 가깝다. 작가의 화면에는 집과 숲, 풀과 같은 자연의 요소들이 반복적으로 등장한다. 그러나 이들은 익숙한 풍경을 재현하기 위한 소재가 아니다. 기억과 감각, 경험의 파편들이 중첩되어 형성된 내면의 풍경이자, 현실과 상상의 경계에 놓인 회화적 공간이다. 화면 속 집은 하나의 안정된 구조로 자리하지만, 그 주변을 둘러싼 자연은 유동적인 붓질과 겹겹이 쌓인 색채 속에서 끊임없이 변화한다. 고정된 형태와 불확실한 감각이 공존하는 화면은 정지된 풍경 안에 내재된 심리적 움직임을 드러낸다. 이러한 풍경을 형성하는 것은 이미지뿐만이 아니다. 물감을 흘리고, 닦아내고, 다시 덧그리는 반복적인 행위는 화면 위에 예측할 수 없는 흔적과 질감을 남긴다. 작가는 의도적으로 통제된 형상과 우연히 발생한 물질적 흔적 사이를 오가며 회화의 가능성을 탐색한다. 흘러내린 물감의 자국과 거칠게 남겨진 붓질, 서로 겹쳐진 색의 층위는 각기 다른 시간과 행위의 기록이 되어 화면에 축적된다. 그 결과 풍경은 하나의 완결된 이미지에서 벗어나 물질과 시간, 감각이 교차하는 하나의 표면으로 확장된다. 여기서 회화의 표면은 단순히 풍경을 담아내는 평면이 아니라, 감각과 기억이 머물고 축적되는 장소가 된다. 자연의 형태와 물질의 흔적이 서로 침투하고 중첩되는 과정에서 화면은 현실의 풍경과 내면의 기억 사이에 놓인 새로운 공간을 만들어낸다. 관람자는 그 안에서 익숙한 자연의 이미지를 발견하는 동시에, 명확하게 규정되지 않는 감정과 감각의 흐름을 마주하게 된다. 작가가 제안하는 휴양지는 현실로부터의 도피나 이상화된 안식처가 아니다. 오히려 외부의 시선과 사회적 역할에서 잠시 벗어나 자신에게 집중하고, 그동안 무심히 지나쳐 온 내면의 감각을 다시 들여다보는 사유의 공간이다. 그의 회화는 특정한 장소를 보여주기보다 우리가 각자의 기억과 감정으로 완성해 나갈 수 있는 장소를 제안한다."
     },
     {
+      "seq": "412770",
+      "title": "김주원, 심다은, 이연미 <사실의 말투 According to>",
+      "start": "2026-12-09",
+      "end": "2026-12-27",
+      "venueId": "13090",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/3c0d37fbb1324e2f9bb37039f82580b6.png",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://16akaiv.com/exhibitions/according-to",
+      "phone": "16아카이브 공식 이메일(16akaiv@gmail.com)",
+      "description": ""
+    },
+    {
+      "seq": "413106",
+      "title": "[충북갤러리 서울] 최규락 개인전 <합리적 급진주의자>",
+      "start": "2026-12-09",
+      "end": "2026-12-21",
+      "venueId": "1553",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/7b95f689b824447691fc0b7f2e043873.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.cbfc.or.kr/home/sub.php?menukey=6444&mod=view&no=2537021",
+      "phone": "043-299-9389",
+      "description": ""
+    },
+    {
+      "seq": "413010",
+      "title": "국제교류전 《사운드는 언제나 살아있다》",
+      "start": "2026-12-10",
+      "end": "2027-03-21",
+      "venueId": "2554",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/45c8eca36d5541e89a609a87ad29e33e.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597141",
+      "phone": "서울시립 북서울미술관 02-2124-5248~9",
+      "description": ""
+    },
+    {
       "seq": "412795",
       "title": "《우리는 무수히 많은 제목과 이름 속에서 길을 잃고》",
       "start": "2026-12-10",
@@ -1343,20 +1228,6 @@
       "isPermanent": false,
       "sourceUrl": "https://archivist.kr/exi?m=gov&i=1796816618",
       "phone": "+82 (0)2-962-7911",
-      "description": ""
-    },
-    {
-      "seq": "413098",
-      "title": "이호철 개인전 《꿈을 잡다》",
-      "start": "2026-12-10",
-      "end": "2026-12-20",
-      "venueId": "2566",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121021204891122.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.jma.go.kr/web/page.php?pcode=AA01&exhibit_code=26120809212136&&s_ecate=all",
-      "phone": "전북도립미술관 서울분관 02-720-4354",
       "description": ""
     },
     {
@@ -1430,20 +1301,6 @@
       "description": "강보원 개인전 ⟪Grass Kaleidosope(풀의 만화경)⟫ 우리가 무심코 드러내는 작은 습관들, 일상 속에서 반복하는 관습들. 우리 삶을 둘러싼 크고 작은 행위들은 저마다의 방식으로 우리에게 영향을 미쳐왔다. 살아오며 쌓아온 경험의 총체는 푸르고 생명력 넘치는 풀밭과도 같다. 사소한 만남에서부터 세계를 바라보는 관점을 뒤바꾼 사건에 이르기까지, 모든 경험은 한 줄기의 가느다란 풀잎으로 존재한다. 언뜻 보기에 풀잎 하나는 하찮고, 보잘것없으며, 때로는 무미건조해 보인다. 우리는 대부분의 시간 동안 그 하나하나를 기억하지 못하며, 어떤 것은 불편함이나 짐으로 남기도 한다. 때로는 너무 오래 들여다보는 것만으로도 아픔을 느낀다. 그러나 모든 풀잎은 저마다 풀밭을 이루는 데 기여한다. 우리가 저지른 실수와 우리 곁을 스쳐 지나갔거나 여전히 머물러 있는 사람들이 남긴 상처를 온전히 지나쳐 보기란 쉽지 않다. 하지만 한 걸음 물러서서 우리가 그토록 애써 지켜온 풍경을 바라보지 않는다면, 그 풀밭이 품고 있는 풍요로움을 온전히 누릴 수 없을 것이다. 어떤 풀잎은 생기를 잃었고, 어떤 것은 꺾였으며, 또 어떤 것은 시들었다. 그러나 여전히 수많은 풀잎은 푸르며 살아가기를 원한다. 이들은 더욱 깊이 뿌리를 내리고, 앞으로 마주할 시련과 역경을 견뎌낼 자양분이 되어줄 것이다. 시간이 흐르면서 풀밭은 우리가 새롭게 마주하는 수많은 경험과 함께 자라난다. 《Grass Kaleidoscope》는 하나의 디딤돌이다. 또다시 실수하지 않기 위해 사소한 것들에 몰두하는 데서 벗어나, 새로운 경험을 향해 나아가기를 권한다. 이곳에 펼쳐진 이미지들은 크든 작든 나의 풀밭에서 비롯된 것들이다. 그 모든 것은 결국 같은 언덕에서 자라났다. Little habits that we show, or the certain traditions we participate in. The actions you surround yourself with have affected you in some way. The scope of lived experience is similar to a lush and vibrant field of grass. Every small encounter, and great perspective changing event, is to be represented by an individual fine blade of grass. Perhaps at first glance, the single piece of grass is insignificant, underwhelming, and perhaps dull. You may not remember each one most of the time, and maybe it serves more as an inconvenience or burden. And sometimes, it even hurts when you focus on it for too long. However, every strand partakes in building the field. It’s difficult to completely look past our errors, or even the ones left behind by the people who came and went, or even stayed. But we can not truly reap the bounty of the field without taking a step back and seeing what we have worked so hard on keeping alive. Some blades are dull, some broken, and others wilted. But many are green and want to live. They will grow deeper roots, and supply water to the other trials and tribulations that may come your way. As time continues, the field grows alongside the many new experiences you gain. Grass Kaleidoscope is a stepping stone. To take a step back from focusing on the nuances that prevent making new mistakes, but to encourage seeking new experiences. Images which stem from my field of grass, both grand or small. Regardless, they all come from the same hill. 2026.12.15. - 12.29."
     },
     {
-      "seq": "412605",
-      "title": "《풍경을 사유하는 감각》",
-      "start": "2026-12-16",
-      "end": "2026-12-20",
-      "venueId": "6711",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/93f4dfbed7844c3584fa91d344733978.jpg",
-      "price": "-",
-      "isFree": false,
-      "isPermanent": false,
-      "sourceUrl": "https://galleryjiha.com/exhibitions/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176886511&t=board",
-      "phone": "갤러리 지하",
-      "description": ""
-    },
-    {
       "seq": "413918",
       "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
       "start": "2026-12-16",
@@ -1469,6 +1326,20 @@
       "isPermanent": false,
       "sourceUrl": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&action=view&exhiCd=004&exhiTp=N&lang=KOR&eSeq=965",
       "phone": "062-613-7100",
+      "description": ""
+    },
+    {
+      "seq": "414022",
+      "title": "송수련컬렉션 기증기획전 《관조-추상》",
+      "start": "2026-12-17",
+      "end": "2027-03-21",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+      "phone": "서울시립미술관 02-2124-8868",
       "description": ""
     },
     {
