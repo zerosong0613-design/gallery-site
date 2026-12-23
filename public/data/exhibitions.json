@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:09:18.958Z",
+  "updatedAt": "2026-12-23T20:09:14.864Z",
   "venues": [
     {
       "id": "984",
@@ -326,15 +326,6 @@
       "url": "https://www.instagram.com/arcade.seoul"
     },
     {
-      "id": "6508",
-      "name": "슈페리어갤러리",
-      "lat": 37.5080952698916,
-      "lng": 127.062000046367,
-      "sigungu": "강남구",
-      "address": "서울특별시 강남구 테헤란로 528 슈페리어갤러리",
-      "url": "https://www.instagram.com/superior_gallery/"
-    },
-    {
       "id": "13090",
       "name": "16아카이브",
       "lat": 37.5633707166453,
@@ -398,15 +389,6 @@
       "url": "http://seoripulgallery.com/"
     },
     {
-      "id": "986",
-      "name": "소월아트홀(성동문화회관)",
-      "lat": 37.55936938037294,
-      "lng": 127.03607589832066,
-      "sigungu": "성동구",
-      "address": "서울특별시 성동구 왕십리로 281 소월아트홀",
-      "url": "https://www.sdfac.or.kr/"
-    },
-    {
       "id": "12801",
       "name": "유엠 갤러리",
       "lat": 37.5218061311101,
@@ -434,15 +416,6 @@
       "url": "http://www.gfac.kr/"
     },
     {
-      "id": "9036",
-      "name": "아트코드갤러리",
-      "lat": 37.51483271722348,
-      "lng": 127.03676705476903,
-      "sigungu": "강남구",
-      "address": "서울특별시 강남구 언주로130길 14 아트코드갤러리",
-      "url": "https://www.artcode.co.kr"
-    },
-    {
       "id": "1553",
       "name": "인사아트센터",
       "lat": 37.57384613490149,
@@ -450,6 +423,15 @@
       "sigungu": "종로구",
       "address": "서울특별시 종로구 인사동길 41-1 인사아트센터",
       "url": "http://www.insaartcenter.com/"
+    },
+    {
+      "id": "9036",
+      "name": "아트코드갤러리",
+      "lat": 37.51483271722348,
+      "lng": 127.03676705476903,
+      "sigungu": "강남구",
+      "address": "서울특별시 강남구 언주로130길 14 아트코드갤러리",
+      "url": "https://www.artcode.co.kr"
     },
     {
       "id": "13535",
@@ -461,15 +443,6 @@
       "url": "http://museumhead.com/"
     },
     {
-      "id": "5352",
-      "name": "갤러리조은",
-      "lat": 37.53803023093744,
-      "lng": 127.00073545569826,
-      "sigungu": "용산구",
-      "address": "서울특별시 용산구 이태원로55가길 3 갤러리조은",
-      "url": "https://galleryjoeun.com"
-    },
-    {
       "id": "10896",
       "name": "스페이스 소포라",
       "lat": 37.567854858877,
@@ -479,13 +452,22 @@
       "url": "https://www.spacesophora.com/"
     },
     {
-      "id": "1588",
-      "name": "나루아트센터 갤러리(전시실)",
-      "lat": 37.53779974779631,
-      "lng": 127.07043097641657,
-      "sigungu": "광진구",
-      "address": "서울특별시 광진구 능동로 76 나루아트센터",
-      "url": "http://www.naruart.or.kr/"
+      "id": "2325",
+      "name": "겸재정선미술관",
+      "lat": 37.57221395864607,
+      "lng": 126.83847679394061,
+      "sigungu": "강서구",
+      "address": "서울특별시 강서구 양천로47길 36 겸재정선미술관",
+      "url": "http://www.gjjs.or.kr/"
+    },
+    {
+      "id": "5352",
+      "name": "갤러리조은",
+      "lat": 37.53803023093744,
+      "lng": 127.00073545569826,
+      "sigungu": "용산구",
+      "address": "서울특별시 용산구 이태원로55가길 3 갤러리조은",
+      "url": "https://galleryjoeun.com"
     },
     {
       "id": "13335",
@@ -495,6 +477,15 @@
       "sigungu": "용산구",
       "address": "서울특별시 용산구 대사관로12길 8 지하층 101호",
       "url": "https://omg-kr.com"
+    },
+    {
+      "id": "1588",
+      "name": "나루아트센터 갤러리(전시실)",
+      "lat": 37.53779974779631,
+      "lng": 127.07043097641657,
+      "sigungu": "광진구",
+      "address": "서울특별시 광진구 능동로 76 나루아트센터",
+      "url": "http://www.naruart.or.kr/"
     },
     {
       "id": "13129",
@@ -960,20 +951,6 @@
       "description": ""
     },
     {
-      "seq": "409449",
-      "title": "《요모조모 이슬기》",
-      "start": "2026-11-26",
-      "end": "2027-02-28",
-      "venueId": "1387",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/94fd0abcdb9140e789156ff612da386e.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
-      "phone": "서울시립미술관 02-2124-8868",
-      "description": ""
-    },
-    {
       "seq": "412881",
       "title": "[양천중앙도서관] 내가 사는 이곳이 그림이었다! - 겸재 정선이 본 옛 양천",
       "start": "2026-11-26",
@@ -985,6 +962,20 @@
       "isPermanent": false,
       "sourceUrl": "https://yfac.kr/main/site/ticket/page3.do?proc_type=view&tidx=544&prepage=%2Fmain%2Fsite%2Fticket%2Fpage3.do",
       "phone": "02-2699-5919",
+      "description": ""
+    },
+    {
+      "seq": "409449",
+      "title": "《요모조모 이슬기》",
+      "start": "2026-11-26",
+      "end": "2027-02-28",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/94fd0abcdb9140e789156ff612da386e.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
+      "phone": "서울시립미술관 02-2124-8868",
       "description": ""
     },
     {
@@ -1100,20 +1091,6 @@
       "description": ""
     },
     {
-      "seq": "410588",
-      "title": "《마음이 와주어서》 | With Thanks 展",
-      "start": "2026-12-07",
-      "end": "2026-12-23",
-      "venueId": "6508",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/0de9d097993e46fca30b731f2b375308.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://blog.naver.com/gallery3366",
-      "phone": "02-2192-3366",
-      "description": ""
-    },
-    {
       "seq": "413650",
       "title": "《함께해, 양! -멀고도 가까운 양 이야기-》",
       "start": "2026-12-08",
@@ -1226,20 +1203,6 @@
       "description": ""
     },
     {
-      "seq": "413914",
-      "title": "2026 성동구 근현대 사진이야기",
-      "start": "2026-12-15",
-      "end": "2026-12-23",
-      "venueId": "986",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/b517a0731a53412eb52b420f9c81dc85.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1722&page=1&p_kind=exhibit&s_idx=&pfmIng=1&s_keyword=&_csrf=a8d5775c-deed-4c09-8c9c-4414637e5d9a",
-      "phone": "02-2286-6234",
-      "description": ""
-    },
-    {
       "seq": "413342",
       "title": "이성수 : 진동하다-LOGS in OSCILLATION",
       "start": "2026-12-15",
@@ -1282,6 +1245,20 @@
       "description": ""
     },
     {
+      "seq": "414140",
+      "title": "조성호 개인전 “반풍경 - 들판을 위에 두다”",
+      "start": "2026-12-16",
+      "end": "2026-12-28",
+      "venueId": "1553",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271737656.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&action=view&exhiCd=004&exhiTp=N&lang=KOR&eSeq=965",
+      "phone": "062-613-7100",
+      "description": ""
+    },
+    {
       "seq": "414241",
       "title": "[아트코드갤러리] 산타가 맡겨둔 선물",
       "start": "2026-12-16",
@@ -1296,17 +1273,17 @@
       "description": ""
     },
     {
-      "seq": "414140",
-      "title": "조성호 개인전 “반풍경 - 들판을 위에 두다”",
-      "start": "2026-12-16",
-      "end": "2026-12-28",
-      "venueId": "1553",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271737656.jpg",
+      "seq": "414022",
+      "title": "송수련컬렉션 기증기획전 《관조-추상》",
+      "start": "2026-12-17",
+      "end": "2027-03-21",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&action=view&exhiCd=004&exhiTp=N&lang=KOR&eSeq=965",
-      "phone": "062-613-7100",
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+      "phone": "서울시립미술관 02-2124-8868",
       "description": ""
     },
     {
@@ -1324,34 +1301,6 @@
       "description": ""
     },
     {
-      "seq": "412870",
-      "title": "From Here to There",
-      "start": "2026-12-17",
-      "end": "2027-01-09",
-      "venueId": "5352",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120921212137240.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "http://www.galleryjoeun.com",
-      "phone": "02-790-5889",
-      "description": "갤러리조은은 2026년 12월 17일부터 2027년 1월 9일까지 최명애의 개인전 《From Here to There》를 개최한다. 이번 전시에서는 일상에서 마주하는 자연과의 교감, 그리고 그 순간 마음에 일어나는 감정을 색과 선으로 옮긴 회화 11점과 드로잉 15점 등 총 26점을 선보인다. 최명애의 화면을 채우는 것은 거창한 풍경이 아니라 삶 가까이에 있는 자연이다. 달이 뜬 밤하늘과 눈 내리는 밤의 정적, 봄의 새순과 장마 뒤의 뭉게구름, 마당 감나무의 붉은 감, 잎이 진 뒤 드러나는 산의 골격까지. 특히 오랜 세월 제자리를 지켜온 노거수(老巨樹)는 작가가 \"시간이 빚어낸 예술품\"이라 부르는 대상으로, 굽고 갈라진 가지와 상처마다 새겨진 시간이 화면 위에 응축된다. 그동안 사회에 대한 관심과 함께 출산과 생명, 모성, 집과 가정을 주제로 사회 속 가족의 의미를 탐구해 온 최명애는 자녀들이 분가한 뒤 자연을 관찰하고 향유하는 시간이 길어졌다. 최근 작업에서 그는 자연 앞에서 마주하는 생명의 신성함과 그때 느끼는 내면의 감정을 한층 깊이 들여다본다. 작가는 이러한 작업이 지금의 자신에게 더 솔직하다고 말한다. 최명애가 화면에 담고자 하는 것은 대상의 생김새가 아니라 그 안에서 살아 움직이는 기운, 곧 기운생동(氣韻生動)이다. 그래서 그는 사실적인 재현이나 기하학적 구성보다 추상적이고 표현적인 조형 언어를 택한다. 조안 미첼, 세실리 브라운 등 추상표현주의 작가들과 최욱경의 작업에 관심을 두는 한편, 겸재 정선의 〈인왕제색도〉가 지닌 산의 견고함과 힘 있는 필력, 제백석 작품의 유려한 선과 추상적 질서에서도 영감을 얻는다. 하나의 양식에 머무르기보다 구름과 별, 꽃과 산을 넘나들며 그리는 그의 화면에는 글씨의 필치처럼 고유한 선과 색감이 배어 있다. 두 해째 겨울마다 다시 붓을 대고 있는 '눈 내리는 밤' 캔버스처럼, 오래 바라보고 머무는 시간 또한 작업의 일부다. 전시 제목 《From Here to There》는 작가가 지나온 길이자 아직 정해지지 않은 앞으로의 방향을 뜻한다. 그때그때 자신에게 솔직한 목소리가 무엇인지 묻고 그에 맞는 조형 언어를 찾아가겠다는 최명애의 태도는, 작가 자신의 표현처럼 \"길을 찾는 구도자\"의 걸음을 닮았다. 연말연시에 열리는 이번 전시는 관객에게 일상의 자연 앞에 잠시 멈추어 서는 시간을 건넬 것이다. 최명애(b. 1951)는 경상북도에서 태어나 서울대학교 미술대학 서양화과를 졸업했다. 이후 같은 대학 인문대학원과 미국 하와이대학교 미술대학원에서 회화를 전공해 석사 학위를 받았으며, 세종대학교, 경희대학교, 부산여자대학교, 강남대학교 등에서 후학을 가르쳤다. 2022년과 2023년 갤러리조은, 2024년 금호미술관에서 개인전을 열었으며, 키아프(Kiaf)와 아트부산 등 국내 주요 아트페어에도 꾸준히 소개되며 미술 시장에서 입지를 넓혀 가고 있다."
-    },
-    {
-      "seq": "414022",
-      "title": "송수련컬렉션 기증기획전 《관조-추상》",
-      "start": "2026-12-17",
-      "end": "2027-03-21",
-      "venueId": "1387",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
-      "phone": "서울시립미술관 02-2124-8868",
-      "description": ""
-    },
-    {
       "seq": "412977",
       "title": "독한 독백 The Obsessive Murmur",
       "start": "2026-12-17",
@@ -1366,18 +1315,46 @@
       "description": ""
     },
     {
-      "seq": "412756",
-      "title": "완전한 아우라 Looking Your Aura Season3",
-      "start": "2026-12-19",
-      "end": "2026-12-24",
-      "venueId": "1588",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cf44ba4fd05d4faebd380cbfee3ae20c.jpg",
+      "seq": "414685",
+      "title": "진희란, 山路(산로)",
+      "start": "2026-12-17",
+      "end": "2026-12-27",
+      "venueId": "2325",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4b896fc2485c4e88827e2dfe3432cfdf.jpg",
+      "price": "성인 1,000원 / 청소년 및 군경 500원",
+      "isFree": false,
+      "isPermanent": false,
+      "sourceUrl": "https://www.gangseo.seoul.kr/munhwa/mh010101/view?showSn=417&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "phone": "02-2659-2206~7",
+      "description": ""
+    },
+    {
+      "seq": "414684",
+      "title": "정오경, 복을 쌓다",
+      "start": "2026-12-17",
+      "end": "2026-12-27",
+      "venueId": "2325",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/1fc9547fba164fc6b5a22908b847bbeb.jpg",
+      "price": "성인 1,000원 / 청소년 및 군경 500원",
+      "isFree": false,
+      "isPermanent": false,
+      "sourceUrl": "https://culture.gangseo.seoul.kr/gsfc/culture/kgallery/display/view.do?menuNo=800067&cultureSn=274",
+      "phone": "02-2659-2206~7",
+      "description": ""
+    },
+    {
+      "seq": "412870",
+      "title": "From Here to There",
+      "start": "2026-12-17",
+      "end": "2027-01-09",
+      "venueId": "5352",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120921212137240.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://tlent.imweb.me/",
-      "phone": "010-7231-4729",
-      "description": ""
+      "sourceUrl": "http://www.galleryjoeun.com",
+      "phone": "02-790-5889",
+      "description": "갤러리조은은 2026년 12월 17일부터 2027년 1월 9일까지 최명애의 개인전 《From Here to There》를 개최한다. 이번 전시에서는 일상에서 마주하는 자연과의 교감, 그리고 그 순간 마음에 일어나는 감정을 색과 선으로 옮긴 회화 11점과 드로잉 15점 등 총 26점을 선보인다. 최명애의 화면을 채우는 것은 거창한 풍경이 아니라 삶 가까이에 있는 자연이다. 달이 뜬 밤하늘과 눈 내리는 밤의 정적, 봄의 새순과 장마 뒤의 뭉게구름, 마당 감나무의 붉은 감, 잎이 진 뒤 드러나는 산의 골격까지. 특히 오랜 세월 제자리를 지켜온 노거수(老巨樹)는 작가가 \"시간이 빚어낸 예술품\"이라 부르는 대상으로, 굽고 갈라진 가지와 상처마다 새겨진 시간이 화면 위에 응축된다. 그동안 사회에 대한 관심과 함께 출산과 생명, 모성, 집과 가정을 주제로 사회 속 가족의 의미를 탐구해 온 최명애는 자녀들이 분가한 뒤 자연을 관찰하고 향유하는 시간이 길어졌다. 최근 작업에서 그는 자연 앞에서 마주하는 생명의 신성함과 그때 느끼는 내면의 감정을 한층 깊이 들여다본다. 작가는 이러한 작업이 지금의 자신에게 더 솔직하다고 말한다. 최명애가 화면에 담고자 하는 것은 대상의 생김새가 아니라 그 안에서 살아 움직이는 기운, 곧 기운생동(氣韻生動)이다. 그래서 그는 사실적인 재현이나 기하학적 구성보다 추상적이고 표현적인 조형 언어를 택한다. 조안 미첼, 세실리 브라운 등 추상표현주의 작가들과 최욱경의 작업에 관심을 두는 한편, 겸재 정선의 〈인왕제색도〉가 지닌 산의 견고함과 힘 있는 필력, 제백석 작품의 유려한 선과 추상적 질서에서도 영감을 얻는다. 하나의 양식에 머무르기보다 구름과 별, 꽃과 산을 넘나들며 그리는 그의 화면에는 글씨의 필치처럼 고유한 선과 색감이 배어 있다. 두 해째 겨울마다 다시 붓을 대고 있는 '눈 내리는 밤' 캔버스처럼, 오래 바라보고 머무는 시간 또한 작업의 일부다. 전시 제목 《From Here to There》는 작가가 지나온 길이자 아직 정해지지 않은 앞으로의 방향을 뜻한다. 그때그때 자신에게 솔직한 목소리가 무엇인지 묻고 그에 맞는 조형 언어를 찾아가겠다는 최명애의 태도는, 작가 자신의 표현처럼 \"길을 찾는 구도자\"의 걸음을 닮았다. 연말연시에 열리는 이번 전시는 관객에게 일상의 자연 앞에 잠시 멈추어 서는 시간을 건넬 것이다. 최명애(b. 1951)는 경상북도에서 태어나 서울대학교 미술대학 서양화과를 졸업했다. 이후 같은 대학 인문대학원과 미국 하와이대학교 미술대학원에서 회화를 전공해 석사 학위를 받았으며, 세종대학교, 경희대학교, 부산여자대학교, 강남대학교 등에서 후학을 가르쳤다. 2022년과 2023년 갤러리조은, 2024년 금호미술관에서 개인전을 열었으며, 키아프(Kiaf)와 아트부산 등 국내 주요 아트페어에도 꾸준히 소개되며 미술 시장에서 입지를 넓혀 가고 있다."
     },
     {
       "seq": "413944",
@@ -1391,6 +1368,20 @@
       "isPermanent": false,
       "sourceUrl": "https://omg-kr.com/morphmorph",
       "phone": "010-5718-9989",
+      "description": ""
+    },
+    {
+      "seq": "412756",
+      "title": "완전한 아우라 Looking Your Aura Season3",
+      "start": "2026-12-19",
+      "end": "2026-12-24",
+      "venueId": "1588",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cf44ba4fd05d4faebd380cbfee3ae20c.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://tlent.imweb.me/",
+      "phone": "010-7231-4729",
       "description": ""
     },
     {
