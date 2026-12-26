@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:09:20.838Z",
+  "updatedAt": "2026-12-26T20:09:22.154Z",
   "venues": [
     {
       "id": "984",
@@ -272,15 +272,6 @@
       "url": "https://www.geuntae.co.kr/"
     },
     {
-      "id": "13225",
-      "name": "갤러리나우",
-      "lat": 37.5227599286117,
-      "lng": 127.034970463533,
-      "sigungu": "강남구",
-      "address": "서울특별시 강남구 언주로152길 16 갤러리나우",
-      "url": "https://gallery-now.com/"
-    },
-    {
       "id": "10476",
       "name": "이정 갤러리",
       "lat": 37.5128320848839,
@@ -389,15 +380,6 @@
       "url": "http://www.umgallery.co.kr"
     },
     {
-      "id": "9036",
-      "name": "아트코드갤러리",
-      "lat": 37.51483271722348,
-      "lng": 127.03676705476903,
-      "sigungu": "강남구",
-      "address": "서울특별시 강남구 언주로130길 14 아트코드갤러리",
-      "url": "https://www.artcode.co.kr"
-    },
-    {
       "id": "7961",
       "name": "강남문화재단",
       "lat": 37.51632112050374,
@@ -416,6 +398,24 @@
       "url": "http://www.insaartcenter.com/"
     },
     {
+      "id": "9036",
+      "name": "아트코드갤러리",
+      "lat": 37.51483271722348,
+      "lng": 127.03676705476903,
+      "sigungu": "강남구",
+      "address": "서울특별시 강남구 언주로130길 14 아트코드갤러리",
+      "url": "https://www.artcode.co.kr"
+    },
+    {
+      "id": "10896",
+      "name": "스페이스 소포라",
+      "lat": 37.567854858877,
+      "lng": 126.974177706329,
+      "sigungu": "중구",
+      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
+      "url": "https://www.spacesophora.com/"
+    },
+    {
       "id": "5352",
       "name": "갤러리조은",
       "lat": 37.53803023093744,
@@ -432,15 +432,6 @@
       "sigungu": "강서구",
       "address": "서울특별시 강서구 양천로47길 36 겸재정선미술관",
       "url": "http://www.gjjs.or.kr/"
-    },
-    {
-      "id": "10896",
-      "name": "스페이스 소포라",
-      "lat": 37.567854858877,
-      "lng": 126.974177706329,
-      "sigungu": "중구",
-      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
-      "url": "https://www.spacesophora.com/"
     },
     {
       "id": "13535",
@@ -468,15 +459,6 @@
       "sigungu": "강서구",
       "address": "서울특별시 강서구 등촌로39마길 5 102호",
       "url": "https://www.instagram.com/becoming.gallery"
-    },
-    {
-      "id": "13622",
-      "name": "뎁센드1 갤러리",
-      "lat": 37.5393125320155,
-      "lng": 127.056507384332,
-      "sigungu": "성동구",
-      "address": "서울특별시 성동구 뚝섬로9길 11-1 B1",
-      "url": "https://www.depthend-gallery.com/"
     },
     {
       "id": "6711",
@@ -975,20 +957,6 @@
       "description": ""
     },
     {
-      "seq": "410344",
-      "title": "풍경을 사유하다 Meditations on the Mindscape",
-      "start": "2026-12-02",
-      "end": "2026-12-26",
-      "venueId": "13225",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120121184528054.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "http://www.gallery-now.com",
-      "phone": "02-725-2930",
-      "description": "1990년대 후반 실내풍경에서 시작된 남경민 작가의 작업은 나비풍경과 화가의 작업실, 화가의 서재를 거쳐 최근의 밤 풍경으로 이어져 왔다. 서로 다른 소재와 형식으로 전개되었지만, 그 중심에는 자신을 이해하고 존재의 의미를 찾아가는 과정이 자리한다. 작가는 회화 속 공간을 '나를 담는 그릇'이라고 표현한다. 창과 문을 통해 들어오는 빛과 어둠, 거울에 반영된 풍경, 화면 속에 배치된 사물들은 모두 작가의 감정과 의식을 담아내는 요소들이다. 작가에게 공간은 현실을 재현하는 장소인 동시에 기억과 상상, 사유가 결합하여 형성되는 또 하나의 세계이며, 그림 속에 구축된 풍경은 곧 작가 자신을 드러내는 방식이 되었다. 이러한 공간에 대한 탐구는 남경민 작가의 대표적인 연작인 '화가의 작업실'에서 구체화되었다. 자신의 작업실을 내면과 마주하는 공간으로 인식했던 작가는 고흐, 세잔, 모네, 마그리트 등 미술사 속 거장들의 작업실을 상상으로 재구성하기 시작했다. 이 과정에서 작가는 단순히 그들의 작업 환경을 재현하는 것이 아니라 작품과 생애를 연구하고, 그들이 추구했던 예술적 가치와 삶의 흔적을 자신의 회화 안으로 불러들였다. 실제 공간과 상상 속 공간, 과거와 현재가 중첩된 화면에서 거장들의 작품과 사물은 서로 관계를 맺으며 새로운 풍경을 형성한다. 특히 창과 문, 거울은 서로 다른 공간을 연결하면서 현실과 비현실의 경계를 모호하게 만드는 중요한 장치로 기능했다. 작가는 이처럼 다른 예술가들의 세계를 탐구하고 그들과 상상 속의 대화를 나누는 과정을 통해 자신의 예술관을 되돌아보았다. 결국 화가의 작업실 역시 타인의 삶을 빌려 작가 자신의 내면을 들여다보는 공간이었던 셈이다. 최근 남경민 작가의 시선은 오랫동안 창밖에 자리했던 자연으로 더욱 깊이 향하고 있다. 이러한 변화에는 19년 만에 다시 찾은 영은미술관의 경험이 자리한다. 과거 같은 작업실에서 하루 대부분을 그림에 몰두했던 작가는 당시 창밖의 자연을 충분히 바라볼 여유조차 없었다고 회상한다. 그러나 오랜 시간이 흐른 뒤 다시 마주한 숲은 이전과는 다른 깊이로 다가왔다. 작가는 그 변화를 자연의 성장 뿐 아니라 자신이 지나온 시간과 예술에 대한 인식의 변화에서 발견한다. 어린 시절부터 숲과 나무를 사랑하고 자연에서 위안을 얻어왔던 그녀에게 다시 마주한 풍경은 자신의 내면이 투영된 대상으로 다가온 것이다. 과거 실내풍경에서 창 너머의 자연이 동경과 상상의 대상이었다면, 이제 자연은 화면의 중심에서 작가 자신의 사유를 이끌어가는 공간으로 확장되었다. 이러한 변화는 밤의 숲과 수영장을 그린 최근 작품에서 드러난다. 밤의 풍경은 영은미술관의 고요한 숲과 작가가 오랜 시간 간직해 온 개인적인 경험이 결합하여 형성되었다. 약 15년간 수영을 하며 물속에 잠겼을 때 느꼈던 완전한 고요함은 작가에게 깊은 위안의 기억으로 남아 있었다. 외부의 소음에서 벗어나 오롯이 자신에게 집중할 수 있었던 그 순간의 감각은 밤의 숲과 수영장을 그리는 과정에서 되살아났다. 과거 실내풍경의 거울이 자신과 주변 세계를 비추는 장치였다면, 이제 수영장의 수면은 하늘과 나무를 반영하며 작가의 내면을 성찰하게 하는 또 하나의 거울이 된다. 특히 작가는 이전에는 음악이 없는 침묵을 부담스럽게 느꼈지만, 최근에는 오히려 고요함 속에서 더욱 깊이 몰입한다고 말한다. 낮에는 미처 느끼지 못했던 바람과 풀벌레의 소리, 어둠 속에서 더욱 선명해지는 감각들은 밤의 풍경을 사유와 명상의 공간으로 이끈다. 이번 전시에서 남경민 작가는 밤의 숲과 수영장 풍경을 중심으로 새롭게 제작한 나비풍경을 함께 선보인다. 실내에서 열린 창을 향해 날아가는 나비는 작가의 자의식의 흐름을 나타내며, 그 너머의 자연은 밤의 수영장과 숲으로 이어지는 또 다른 풍경을 상상하게 한다. 이러한 공간의 연결은 오랜 시간 자신의 내면을 탐구해 온 작가의 회화적 여정과도 맞닿아 있다. 남경민 작가는 이번 전시를 통해 관람객이 일상의 소란에서 잠시 벗어나 그림 앞에서 자신만의 고요함과 평온을 발견하기를 바란다. 그러나 작품이 전하는 감정과 의미를 하나로 규정하지는 않는다. 작가의 내면에서 출발한 풍경은 관람자의 경험과 감각에 따라 또 다른 공간으로 확장될 수 있기 때문이다. 이번 전시는 작가 남경민이 오랫동안 구축해 온 회화적 공간이 자연을 통해 새로운 깊이로 이어지는 자리이자, 그 풍경을 마주한 관람객 역시 자신의 내면을 돌아보고 잠시 사유의 시간에 머무를 수 있도록 하는 전시이다."
-    },
-    {
       "seq": "412547",
       "title": "김광한 초대전",
       "start": "2026-12-02",
@@ -1185,20 +1153,6 @@
       "description": "세상에는 끊임없이 진동하는 것들이 있다. 우리가 듣는 소리와 음악, 눈에 보이지 않는 미세한 움직임까지. 하나의 떨림은 다른 떨림과 만나 조화를 이루기도 하고, 서로 어긋나기도 한다. 이러한 현상은 우리가 살아가며 맺는 수많은 관계와도 닮아 있다. 《이성수: 진동하다 – LOGS IN OSCILLATION》은 진동이라는 현상을 통해 개별 존재와 그들이 맺는 관계를 살펴보는 전시이다. 이성수는 1999년부터 막대기라는 단순한 형상을 중심으로 회화적 탐구를 이어왔다. 초기 작업에서 막대기가 물감의 물성과 회화적 표현을 탐구하기 위한 형태였다면, 한강의 소설 『작별하지 않는다』를 계기로 다시 등장한 막대기는 개별적인 존재를 상징한다. 소설 속 검은 기둥을 죽은 이를 기리는 비목으로 바라본 작가는 비슷한 형태의 막대기 하나하나에 서로 다른 존재의 의미를 부여한다. 최근의 ‘진동’ 연작에서 작가는 막대기 위에 얹은 유채 물감을 자신의 호흡에 맞춰 나이프로 끌어낸다. 물감의 두께와 화면의 요철, 나이프에 남은 물감의 양에 따라 서로 다른 길이와 간격의 흔적이 만들어진다. 형상의 윤곽을 넘어 뻗어 나가는 색은 고정된 화면에 움직임과 리듬을 부여한다. 화면 속 막대기들은 각자의 형태를 유지하면서도 주변의 색과 움직임에 영향을 주고받는다. 어떤 움직임은 서로 맞물리고, 어떤 움직임은 어긋난다. 이러한 관계는 작품에 따라 추락의 감각으로, 혹은 여러 존재가 함께 추는 춤과 같은 장면으로 나타난다. 이성수에게 진동은 회화 속 움직임을 표현하는 방식인 동시에 존재와 관계를 바라보는 하나의 시선이다. 각각의 막대기가 지닌 고유한 리듬과 그 사이에서 발생하는 공진은 서로 다른 존재들이 함께 살아가는 모습을 떠올리게 한다. 이번 전시는 화면 속 개별적인 존재와 그 사이에 펼쳐지는 움직임을 따라가며, 우리가 타인과 관계를 맺고 공존하는 방식에 대해 생각해 보도록 제안한다. Soungsoo Lee The world is filled with things in constant vibration, from the sounds and music we hear to subtle movements invisible to the eye. One vibration encounters another, sometimes forming harmony and sometimes falling out of sync. These phenomena resemble the countless relationships we form throughout our lives. LOGS IN OSCILLATION explores individual existence and the relationships between beings through the phenomenon of vibration. Since 1999, Soungsoo Lee has explored the simple form of the bar as a means of painterly expression. While the bars in his early works served as a vehicle for investigating the material properties of paint, their reappearance following his encounter with Han Kang’s novel We Do Not Part marks a shift toward the representation of individual existence. Interpreting the black pillars in the novel as memorial markers for the deceased, Lee began to associate each seemingly similar form with a distinct individual. In his recent oscillation series, Lee uses a painting knife to draw oil paint outward from the bars, following the rhythm of his own breathing. Variations in paint thickness, surface texture, and the amount of paint remaining on the knife produce traces of different lengths and intervals. Extending beyond the contours of the forms, these colors bring movement and rhythm to the still surface of the canvas. The bars retain their individual forms while influencing and responding to the colors and movements around them. Some movements intersect, while others diverge. Depending on the work, these relationships evoke a sense of falling or unfold like a dance performed by multiple beings. For Lee, vibration is both a means of expressing movement in painting and a way of contemplating existence and relationships. The distinct rhythms of individual bars and the resonance that emerges between them evoke the ways in which different beings coexist. By inviting viewers to follow the individual forms and the movements that unfold between them, this exhibition offers an opportunity to reflect on how we relate to others and exist together."
     },
     {
-      "seq": "414241",
-      "title": "[아트코드갤러리] 산타가 맡겨둔 선물",
-      "start": "2026-12-16",
-      "end": "2027-01-15",
-      "venueId": "9036",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121821174262735.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/523/view.do?mid=gfac_artcube_02",
-      "phone": "0507-1400-6359",
-      "description": ""
-    },
-    {
       "seq": "413918",
       "title": "[룩인사이드갤러리] 우리를 살게 하는 것",
       "start": "2026-12-16",
@@ -1224,6 +1178,48 @@
       "isPermanent": false,
       "sourceUrl": "https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjExhibit.php?pageID=artmuse0209000000&action=view&exhiCd=004&exhiTp=N&lang=KOR&eSeq=965",
       "phone": "062-613-7100",
+      "description": ""
+    },
+    {
+      "seq": "414241",
+      "title": "[아트코드갤러리] 산타가 맡겨둔 선물",
+      "start": "2026-12-16",
+      "end": "2027-01-15",
+      "venueId": "9036",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/rdf_2026121821174262735.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.gangnam.go.kr/office/gfac/board/gfac_artcube_02/523/view.do?mid=gfac_artcube_02",
+      "phone": "0507-1400-6359",
+      "description": ""
+    },
+    {
+      "seq": "412977",
+      "title": "독한 독백 The Obsessive Murmur",
+      "start": "2026-12-17",
+      "end": "2027-01-22",
+      "venueId": "10896",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.spacesophora.com/",
+      "phone": "널위한문화예술(program@artculture4u.kr)",
+      "description": ""
+    },
+    {
+      "seq": "414022",
+      "title": "송수련컬렉션 기증기획전 《관조-추상》",
+      "start": "2026-12-17",
+      "end": "2027-03-21",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+      "phone": "서울시립미술관 02-2124-8868",
       "description": ""
     },
     {
@@ -1269,34 +1265,6 @@
       "description": ""
     },
     {
-      "seq": "412977",
-      "title": "독한 독백 The Obsessive Murmur",
-      "start": "2026-12-17",
-      "end": "2027-01-22",
-      "venueId": "10896",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.spacesophora.com/",
-      "phone": "널위한문화예술(program@artculture4u.kr)",
-      "description": ""
-    },
-    {
-      "seq": "414022",
-      "title": "송수련컬렉션 기증기획전 《관조-추상》",
-      "start": "2026-12-17",
-      "end": "2027-03-21",
-      "venueId": "1387",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
-      "phone": "서울시립미술관 02-2124-8868",
-      "description": ""
-    },
-    {
       "seq": "413591",
       "title": "야외조각전 《저 지평선을 어지럽혀라》",
       "start": "2026-12-17",
@@ -1336,20 +1304,6 @@
       "isPermanent": false,
       "sourceUrl": "https://becoming-gallery.web.app",
       "phone": "비커밍갤러리 02-2666-7579",
-      "description": ""
-    },
-    {
-      "seq": "414744",
-      "title": "뜻은 붓보다 먼저",
-      "start": "2026-12-22",
-      "end": "2026-12-26",
-      "venueId": "13622",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/6ad8269ecc8f476ba34ed980aa6e2f4a.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://www.depthend-gallery.com/archive/198",
-      "phone": "0507-1325-3176",
       "description": ""
     },
     {
