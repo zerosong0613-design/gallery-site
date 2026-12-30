@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:09:14.684Z",
+  "updatedAt": "2026-12-30T22:35:41.945Z",
   "venues": [
     {
       "id": "984",
@@ -36,15 +36,6 @@
       "sigungu": "송파구",
       "address": "서울특별시 송파구 위례성대로 51 소마미술관 2관",
       "url": "https://soma.kspo.or.kr/main"
-    },
-    {
-      "id": "11777",
-      "name": "숙명여자대학교 정영양자수박물관",
-      "lat": 37.5438324857962,
-      "lng": 126.965458400837,
-      "sigungu": "용산구",
-      "address": "서울특별시 용산구 청파로47길 99 르네상스플라자 1층",
-      "url": "https://home.sookmyung.ac.kr/sites/chungyoungyang/index.do"
     },
     {
       "id": "898",
@@ -335,15 +326,6 @@
       "url": "https://sema.seoul.go.kr/kr/visit/bukseoul"
     },
     {
-      "id": "10469",
-      "name": "갤러리 자인제노",
-      "lat": 37.5796332801339,
-      "lng": 126.972136086372,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 자하문로10길 9-4 서울 종로구 자하문로10길 9-4",
-      "url": "http://www.zeinxeno.co.kr"
-    },
-    {
       "id": "12801",
       "name": "유엠 갤러리",
       "lat": 37.5218061311101,
@@ -371,13 +353,13 @@
       "url": "http://www.insaartcenter.com/"
     },
     {
-      "id": "5352",
-      "name": "갤러리조은",
-      "lat": 37.53803023093744,
-      "lng": 127.00073545569826,
-      "sigungu": "용산구",
-      "address": "서울특별시 용산구 이태원로55가길 3 갤러리조은",
-      "url": "https://galleryjoeun.com"
+      "id": "10896",
+      "name": "스페이스 소포라",
+      "lat": 37.567854858877,
+      "lng": 126.974177706329,
+      "sigungu": "중구",
+      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
+      "url": "https://www.spacesophora.com/"
     },
     {
       "id": "13535",
@@ -389,13 +371,13 @@
       "url": "http://museumhead.com/"
     },
     {
-      "id": "10896",
-      "name": "스페이스 소포라",
-      "lat": 37.567854858877,
-      "lng": 126.974177706329,
-      "sigungu": "중구",
-      "address": "서울특별시 중구 덕수궁길 114 스페이스 소포라",
-      "url": "https://www.spacesophora.com/"
+      "id": "5352",
+      "name": "갤러리조은",
+      "lat": 37.53803023093744,
+      "lng": 127.00073545569826,
+      "sigungu": "용산구",
+      "address": "서울특별시 용산구 이태원로55가길 3 갤러리조은",
+      "url": "https://galleryjoeun.com"
     },
     {
       "id": "349",
@@ -425,13 +407,13 @@
       "url": "https://www.instagram.com/becoming.gallery"
     },
     {
-      "id": "13199",
-      "name": "주석모음집",
-      "lat": 37.5772195722771,
-      "lng": 127.009089447244,
-      "sigungu": "종로구",
-      "address": "서울특별시 종로구 낙산성곽동길 53 1층",
-      "url": "https://archivist.kr/exi?m=gov&i=1778555809"
+      "id": "12942",
+      "name": "K-Arts Space",
+      "lat": 37.60735514765923,
+      "lng": 127.0607993117676,
+      "sigungu": "성북구",
+      "address": "서울특별시 성북구 돌곶이로 34 현승빌딩 2-3층",
+      "url": "https://www.karts.ac.kr/usr/shw/exh/selectUsrShowList.do"
     },
     {
       "id": "13427",
@@ -443,22 +425,13 @@
       "url": "https://cngallery.kr/"
     },
     {
-      "id": "12942",
-      "name": "K-Arts Space",
-      "lat": 37.60735514765923,
-      "lng": 127.0607993117676,
-      "sigungu": "성북구",
-      "address": "서울특별시 성북구 돌곶이로 34 현승빌딩 2-3층",
-      "url": "https://www.karts.ac.kr/usr/shw/exh/selectUsrShowList.do"
-    },
-    {
-      "id": "6711",
-      "name": "갤러리 지하",
-      "lat": 37.55347218419314,
-      "lng": 126.93267494968443,
-      "sigungu": "마포구",
-      "address": "서울특별시 마포구 서강로11길 15 지하 1층",
-      "url": "http://galleryjiha.com/"
+      "id": "13505",
+      "name": "UNAW Gallery",
+      "lat": 37.4966333557707,
+      "lng": 127.026914460572,
+      "sigungu": "서초구",
+      "address": "서울특별시 서초구 서초대로74길 11 B1, UNAW Gallery",
+      "url": "https://unawgallery.com/"
     },
     {
       "id": "13623",
@@ -470,15 +443,6 @@
       "url": "https://www.depthend-gallery.com/"
     },
     {
-      "id": "13505",
-      "name": "UNAW Gallery",
-      "lat": 37.4966333557707,
-      "lng": 127.026914460572,
-      "sigungu": "서초구",
-      "address": "서울특별시 서초구 서초대로74길 11 B1, UNAW Gallery",
-      "url": "https://unawgallery.com/"
-    },
-    {
       "id": "6508",
       "name": "슈페리어갤러리",
       "lat": 37.5080952698916,
@@ -486,6 +450,24 @@
       "sigungu": "강남구",
       "address": "서울특별시 강남구 테헤란로 528 슈페리어갤러리",
       "url": "https://www.instagram.com/superior_gallery/"
+    },
+    {
+      "id": "13546",
+      "name": "서울시복지재단",
+      "lat": 37.5474587622726,
+      "lng": 126.950577944061,
+      "sigungu": "마포구",
+      "address": "서울특별시 마포구 백범로31길 21 서울시복지재단 본관 5층 SWF 갤러리",
+      "url": "https://www.welfare.seoul.kr/web/main/index.do"
+    },
+    {
+      "id": "13422",
+      "name": "와이아트갤러리",
+      "lat": 37.5623817630809,
+      "lng": 126.991642957434,
+      "sigungu": "중구",
+      "address": "서울특별시 중구 퇴계로27길 28 한영빌딩 지하1층 3호 와이아트갤러리",
+      "url": "https://blog.naver.com/gu5658"
     }
   ],
   "exhibitions": [
@@ -543,20 +525,6 @@
       "isPermanent": false,
       "sourceUrl": "https://soma.kspo.or.kr/dspy/display/238",
       "phone": "소마미술관 02-425-1077, somamuseum@kspo.or.kr",
-      "description": ""
-    },
-    {
-      "seq": "383876",
-      "title": "2026년 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <이음-확장>",
-      "start": "2026-05-04",
-      "end": "2026-12-30",
-      "venueId": "11777",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/58ed119a0b7d485883ae7926b2cf440b.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://home.sookmyung.ac.kr/sites/chungyoungyang/index.do",
-      "phone": "정영양자수박물관 02-2077-7210",
       "description": ""
     },
     {
@@ -1106,20 +1074,6 @@
       "description": ""
     },
     {
-      "seq": "413590",
-      "title": "Stella Kim- ANOTHER HAPPY DAY",
-      "start": "2026-12-11",
-      "end": "2026-12-30",
-      "venueId": "10469",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026121421262815959.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "http://www.zeinxeno.co.kr",
-      "phone": "02-737-5751",
-      "description": "전시 기획 의도 ANOTHER HAPPY DAY – 또 하나의 행복한 날 우리는 누구나 행복을 꿈꾸지만, 정작 행복이 무엇인지에 대해서는 끊임없이 질문하며 살아간다. 행복은 삶의 모든 조건이 충족되었을 때 비로소 찾아오는 것일까. 어쩌면 행복이란 완벽한 삶에 도달하는 것이 아니라, 불완전한 삶을 긍정하고 그 안에서 작은 기쁨을 발견하는 태도인지도 모른다. 스텔라 김의 작품은 이러한 질문에서 출발한다. 친숙한 캐릭터와 강렬한 색채, 유쾌한 상상력 이면에는 현대인이 마주하는 삶의 무게와 불안, 욕망과 희망이 공존한다. 왕관의 무게를 견디는 작은 영웅, 다시 시작할 용기를 품은 아톰, 평범한 하루를 특별한 날로 만들어주는 케이크는 우리 자신의 모습을 투영하는 상징적 존재들이다. 작가는 삶의 무게를 무겁게 이야기하기보다 팝아트 특유의 경쾌한 시각 언어를 통해 이를 위로와 희망의 메시지로 전환한다. 그 안에서 우리는 잊고 지냈던 어린 시절의 순수함과 꿈, 그리고 다시 행복해질 수 있다는 가능성을 발견한다. 갤러리 자인제노는 이번 전시를 통해 예술이 일상의 작은 위로이자 삶을 긍정하는 하나의 계기가 될 수 있기를 바란다. 한 해를 마무리하고 새로운 시간을 준비하는 12월, 지나온 시간의 아쉬움보다는 다가올 날들에 대한 설렘을, 잃어버린 것들보다는 여전히 우리 곁에 남아 있는 소중한 것들을 바라보는 시간이 되었으면 한다. 행복은 먼 곳에 있는 것이 아니라 오늘이라는 평범한 하루 속에 존재한다. 그리고 오늘은 우리에게 주어진 또 하나의 행복한 날이다. 갤러리 자인제노 Gallery ZEINXENO"
-    },
-    {
       "seq": "413342",
       "title": "이성수 : 진동하다-LOGS in OSCILLATION",
       "start": "2026-12-15",
@@ -1162,31 +1116,17 @@
       "description": ""
     },
     {
-      "seq": "412870",
-      "title": "From Here to There",
+      "seq": "412977",
+      "title": "독한 독백 The Obsessive Murmur",
       "start": "2026-12-17",
-      "end": "2027-01-09",
-      "venueId": "5352",
-      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120921212137240.jpg",
+      "end": "2027-01-22",
+      "venueId": "10896",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "http://www.galleryjoeun.com",
-      "phone": "02-790-5889",
-      "description": "갤러리조은은 2026년 12월 17일부터 2027년 1월 9일까지 최명애의 개인전 《From Here to There》를 개최한다. 이번 전시에서는 일상에서 마주하는 자연과의 교감, 그리고 그 순간 마음에 일어나는 감정을 색과 선으로 옮긴 회화 11점과 드로잉 15점 등 총 26점을 선보인다. 최명애의 화면을 채우는 것은 거창한 풍경이 아니라 삶 가까이에 있는 자연이다. 달이 뜬 밤하늘과 눈 내리는 밤의 정적, 봄의 새순과 장마 뒤의 뭉게구름, 마당 감나무의 붉은 감, 잎이 진 뒤 드러나는 산의 골격까지. 특히 오랜 세월 제자리를 지켜온 노거수(老巨樹)는 작가가 \"시간이 빚어낸 예술품\"이라 부르는 대상으로, 굽고 갈라진 가지와 상처마다 새겨진 시간이 화면 위에 응축된다. 그동안 사회에 대한 관심과 함께 출산과 생명, 모성, 집과 가정을 주제로 사회 속 가족의 의미를 탐구해 온 최명애는 자녀들이 분가한 뒤 자연을 관찰하고 향유하는 시간이 길어졌다. 최근 작업에서 그는 자연 앞에서 마주하는 생명의 신성함과 그때 느끼는 내면의 감정을 한층 깊이 들여다본다. 작가는 이러한 작업이 지금의 자신에게 더 솔직하다고 말한다. 최명애가 화면에 담고자 하는 것은 대상의 생김새가 아니라 그 안에서 살아 움직이는 기운, 곧 기운생동(氣韻生動)이다. 그래서 그는 사실적인 재현이나 기하학적 구성보다 추상적이고 표현적인 조형 언어를 택한다. 조안 미첼, 세실리 브라운 등 추상표현주의 작가들과 최욱경의 작업에 관심을 두는 한편, 겸재 정선의 〈인왕제색도〉가 지닌 산의 견고함과 힘 있는 필력, 제백석 작품의 유려한 선과 추상적 질서에서도 영감을 얻는다. 하나의 양식에 머무르기보다 구름과 별, 꽃과 산을 넘나들며 그리는 그의 화면에는 글씨의 필치처럼 고유한 선과 색감이 배어 있다. 두 해째 겨울마다 다시 붓을 대고 있는 '눈 내리는 밤' 캔버스처럼, 오래 바라보고 머무는 시간 또한 작업의 일부다. 전시 제목 《From Here to There》는 작가가 지나온 길이자 아직 정해지지 않은 앞으로의 방향을 뜻한다. 그때그때 자신에게 솔직한 목소리가 무엇인지 묻고 그에 맞는 조형 언어를 찾아가겠다는 최명애의 태도는, 작가 자신의 표현처럼 \"길을 찾는 구도자\"의 걸음을 닮았다. 연말연시에 열리는 이번 전시는 관객에게 일상의 자연 앞에 잠시 멈추어 서는 시간을 건넬 것이다. 최명애(b. 1951)는 경상북도에서 태어나 서울대학교 미술대학 서양화과를 졸업했다. 이후 같은 대학 인문대학원과 미국 하와이대학교 미술대학원에서 회화를 전공해 석사 학위를 받았으며, 세종대학교, 경희대학교, 부산여자대학교, 강남대학교 등에서 후학을 가르쳤다. 2022년과 2023년 갤러리조은, 2024년 금호미술관에서 개인전을 열었으며, 키아프(Kiaf)와 아트부산 등 국내 주요 아트페어에도 꾸준히 소개되며 미술 시장에서 입지를 넓혀 가고 있다."
-    },
-    {
-      "seq": "414022",
-      "title": "송수련컬렉션 기증기획전 《관조-추상》",
-      "start": "2026-12-17",
-      "end": "2027-03-21",
-      "venueId": "1387",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
-      "phone": "서울시립미술관 02-2124-8868",
+      "sourceUrl": "https://www.spacesophora.com/",
+      "phone": "널위한문화예술(program@artculture4u.kr)",
       "description": ""
     },
     {
@@ -1204,17 +1144,45 @@
       "description": ""
     },
     {
-      "seq": "412977",
-      "title": "독한 독백 The Obsessive Murmur",
+      "seq": "414022",
+      "title": "송수련컬렉션 기증기획전 《관조-추상》",
       "start": "2026-12-17",
-      "end": "2027-01-22",
-      "venueId": "10896",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/91b402072ce148b79faa42a6f5b8dc30.jpg",
+      "end": "2027-03-21",
+      "venueId": "1387",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/2e9ba9328aef4d72b0cae149eb56e173.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://www.spacesophora.com/",
-      "phone": "널위한문화예술(program@artculture4u.kr)",
+      "sourceUrl": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+      "phone": "서울시립미술관 02-2124-8868",
+      "description": ""
+    },
+    {
+      "seq": "412870",
+      "title": "From Here to There",
+      "start": "2026-12-17",
+      "end": "2027-01-09",
+      "venueId": "5352",
+      "thumbnail": "https://www.culture.go.kr/upload/rdf/26/12/show_2026120921212137240.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "http://www.galleryjoeun.com",
+      "phone": "02-790-5889",
+      "description": "갤러리조은은 2026년 12월 17일부터 2027년 1월 9일까지 최명애의 개인전 《From Here to There》를 개최한다. 이번 전시에서는 일상에서 마주하는 자연과의 교감, 그리고 그 순간 마음에 일어나는 감정을 색과 선으로 옮긴 회화 11점과 드로잉 15점 등 총 26점을 선보인다. 최명애의 화면을 채우는 것은 거창한 풍경이 아니라 삶 가까이에 있는 자연이다. 달이 뜬 밤하늘과 눈 내리는 밤의 정적, 봄의 새순과 장마 뒤의 뭉게구름, 마당 감나무의 붉은 감, 잎이 진 뒤 드러나는 산의 골격까지. 특히 오랜 세월 제자리를 지켜온 노거수(老巨樹)는 작가가 \"시간이 빚어낸 예술품\"이라 부르는 대상으로, 굽고 갈라진 가지와 상처마다 새겨진 시간이 화면 위에 응축된다. 그동안 사회에 대한 관심과 함께 출산과 생명, 모성, 집과 가정을 주제로 사회 속 가족의 의미를 탐구해 온 최명애는 자녀들이 분가한 뒤 자연을 관찰하고 향유하는 시간이 길어졌다. 최근 작업에서 그는 자연 앞에서 마주하는 생명의 신성함과 그때 느끼는 내면의 감정을 한층 깊이 들여다본다. 작가는 이러한 작업이 지금의 자신에게 더 솔직하다고 말한다. 최명애가 화면에 담고자 하는 것은 대상의 생김새가 아니라 그 안에서 살아 움직이는 기운, 곧 기운생동(氣韻生動)이다. 그래서 그는 사실적인 재현이나 기하학적 구성보다 추상적이고 표현적인 조형 언어를 택한다. 조안 미첼, 세실리 브라운 등 추상표현주의 작가들과 최욱경의 작업에 관심을 두는 한편, 겸재 정선의 〈인왕제색도〉가 지닌 산의 견고함과 힘 있는 필력, 제백석 작품의 유려한 선과 추상적 질서에서도 영감을 얻는다. 하나의 양식에 머무르기보다 구름과 별, 꽃과 산을 넘나들며 그리는 그의 화면에는 글씨의 필치처럼 고유한 선과 색감이 배어 있다. 두 해째 겨울마다 다시 붓을 대고 있는 '눈 내리는 밤' 캔버스처럼, 오래 바라보고 머무는 시간 또한 작업의 일부다. 전시 제목 《From Here to There》는 작가가 지나온 길이자 아직 정해지지 않은 앞으로의 방향을 뜻한다. 그때그때 자신에게 솔직한 목소리가 무엇인지 묻고 그에 맞는 조형 언어를 찾아가겠다는 최명애의 태도는, 작가 자신의 표현처럼 \"길을 찾는 구도자\"의 걸음을 닮았다. 연말연시에 열리는 이번 전시는 관객에게 일상의 자연 앞에 잠시 멈추어 서는 시간을 건넬 것이다. 최명애(b. 1951)는 경상북도에서 태어나 서울대학교 미술대학 서양화과를 졸업했다. 이후 같은 대학 인문대학원과 미국 하와이대학교 미술대학원에서 회화를 전공해 석사 학위를 받았으며, 세종대학교, 경희대학교, 부산여자대학교, 강남대학교 등에서 후학을 가르쳤다. 2022년과 2023년 갤러리조은, 2024년 금호미술관에서 개인전을 열었으며, 키아프(Kiaf)와 아트부산 등 국내 주요 아트페어에도 꾸준히 소개되며 미술 시장에서 입지를 넓혀 가고 있다."
+    },
+    {
+      "seq": "409448",
+      "title": "마리 앙투아네트 스타일",
+      "start": "2026-12-18",
+      "end": "2027-03-31",
+      "venueId": "984",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/f7b9ab7718d14ba897296d59845fa46a.png",
+      "price": "성인 8,000원 / 청소년 6,000원 / 어린이 4,000원 / 만 6세 미만 미취학 아동 및 만 65세 이상 무료",
+      "isFree": false,
+      "isPermanent": false,
+      "sourceUrl": "https://www.museum.go.kr/MUSEUM/contents/M0202020000.do?schM=view&menuId=current&exhiSpThemId=3763677&listType=gallery",
+      "phone": "국립중앙박물관 02-2077-9000",
       "description": ""
     },
     {
@@ -1260,34 +1228,6 @@
       "description": ""
     },
     {
-      "seq": "415058",
-      "title": "《전시라고 하긴》",
-      "start": "2026-12-22",
-      "end": "2026-12-30",
-      "venueId": "13199",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/07c15b571ddf4b6596faae8137717be0.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1798266886",
-      "phone": "juwonpark14@gmail.com",
-      "description": ""
-    },
-    {
-      "seq": "415057",
-      "title": "김수진 개인전 《보이지 않는 시간들 The Unseen Hours》",
-      "start": "2026-12-23",
-      "end": "2027-01-03",
-      "venueId": "13427",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cb18826f9b0d43478768b076e0e2d853.jpg",
-      "price": "무료",
-      "isFree": true,
-      "isPermanent": false,
-      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1797799574",
-      "phone": "+82 (0)2-739-6406",
-      "description": ""
-    },
-    {
       "seq": "415098",
       "title": "《본 커터》 𝘉𝘰𝘯𝘦 𝘊𝘶𝘵𝘵𝘦𝘳",
       "start": "2026-12-23",
@@ -1302,31 +1242,17 @@
       "description": ""
     },
     {
-      "seq": "414411",
-      "title": "《환상(Phantasy): 내면의 거울》",
-      "start": "2026-12-24",
-      "end": "2026-12-30",
-      "venueId": "6711",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/0ae1043962884942aa1c11e7a5f42986.jpg",
-      "price": "-",
-      "isFree": false,
-      "isPermanent": false,
-      "sourceUrl": "https://galleryjiha.com/exhibitions/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176914954&t=board",
-      "phone": "갤러리 지하",
-      "description": ""
-    },
-    {
-      "seq": "414424",
-      "title": "「감광(感光) : 한 해의 빛이 맺힌 자리」",
-      "start": "2026-12-27",
-      "end": "2026-12-30",
-      "venueId": "13623",
-      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/d9598c6fca464f80a95477ec3c587e42.jpg",
+      "seq": "415057",
+      "title": "김수진 개인전 《보이지 않는 시간들 The Unseen Hours》",
+      "start": "2026-12-23",
+      "end": "2027-01-03",
+      "venueId": "13427",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cb18826f9b0d43478768b076e0e2d853.jpg",
       "price": "무료",
       "isFree": true,
       "isPermanent": false,
-      "sourceUrl": "https://www.depthend-gallery.com/",
-      "phone": "010-9901-3176",
+      "sourceUrl": "https://archivist.kr/exi?m=gov&i=1797799574",
+      "phone": "+82 (0)2-739-6406",
       "description": ""
     },
     {
@@ -1383,6 +1309,34 @@
       "isPermanent": false,
       "sourceUrl": "https://blog.naver.com/gallery3366",
       "phone": "02-2192-3366",
+      "description": ""
+    },
+    {
+      "seq": "415403",
+      "title": "하트하트아트앤컬처 연간 기획전 <심심한(心心) 전시>",
+      "start": "2027-01-08",
+      "end": "2027-04-02",
+      "venueId": "13546",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/a2ea02f48b224776a768a27758419261.jpg",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://www.heartanc.org/",
+      "phone": "02-430-2000(7944)",
+      "description": ""
+    },
+    {
+      "seq": "415388",
+      "title": "와이아트갤러리 2027 신진작가 기획전 <Still>",
+      "start": "2027-01-09",
+      "end": "2027-02-04",
+      "venueId": "13422",
+      "thumbnail": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/47b64856f39b4a8b8c943f5fa313b420.png",
+      "price": "무료",
+      "isFree": true,
+      "isPermanent": false,
+      "sourceUrl": "https://blog.naver.com/gu5658/224536634529",
+      "phone": "와이아트갤러리 02-579-6881",
       "description": ""
     }
   ]
