@@ -81,6 +81,10 @@ jobs:
           exit 1
         env:
           CULTUREINFO_SERVICE_KEY: ${{ secrets.CULTUREINFO_SERVICE_KEY }}
+          # 해외 서버에서는 공공데이터포털 접속이 막히는 날이 있어 서울 지역의 중계 함수를 거친다(api/cultureinfo.js).
+          # 저장소 Secrets 에 CRON_SECRET(Vercel 과 같은 값)이 없으면 예전처럼 바로 부른다.
+          CULTUREINFO_PROXY_URL: https://oneul-jeonsi.vercel.app/api/cultureinfo
+          CULTUREINFO_PROXY_SECRET: ${{ secrets.CRON_SECRET }}
       - name: 커밋
         if: steps.check.outputs.done != 'true'
         run: |
